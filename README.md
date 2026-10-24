@@ -11,6 +11,9 @@ The round uses the app's monotonic timer and advances during the activity's
 regular data-field updates; it does not start or save the activity recording.
 Start a recording and display this field on an activity data screen before
 using it. It targets touchscreen Connect IQ models listed in `manifest.xml`.
+The screen elements and ready/waiting/go/finished state layouts are defined in
+`resources/layouts/layout.xml`; the field switches layouts during its regular
+data computation rather than drawing elements directly.
 To build, open this folder as a Connect IQ project in Visual Studio Code with
 the Garmin Connect IQ SDK extension installed, or use the SDK's `monkeyc`
 compiler and the appropriate device definition.

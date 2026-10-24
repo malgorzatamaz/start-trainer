@@ -12,157 +12,183 @@
         <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="6" lineNum="42" parent="globals/StartTrainerDelegate" pc="268435540" symbol="onTap"/>
         <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="6" lineNum="43" parent="globals/StartTrainerDelegate" pc="268435543" symbol="onTap"/>
         <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="6" lineNum="44" parent="globals/StartTrainerDelegate" pc="268435552" symbol="onTap"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="6" lineNum="45" parent="globals/StartTrainerDelegate" pc="268435576" symbol="onTap"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="6" lineNum="46" parent="globals/StartTrainerDelegate" pc="268435581" symbol="onTap"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="6" lineNum="48" parent="globals/StartTrainerDelegate" pc="268435596" symbol="onTap"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="7" lineNum="30" parent="globals/StartTrainerDelegate" pc="268435599" symbol="onKey"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="7" lineNum="31" parent="globals/StartTrainerDelegate" pc="268435601" symbol="onKey"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="7" lineNum="34" parent="globals/StartTrainerDelegate" pc="268435633" symbol="onKey"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="7" lineNum="35" parent="globals/StartTrainerDelegate" pc="268435646" symbol="onKey"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="7" lineNum="36" parent="globals/StartTrainerDelegate" pc="268435664" symbol="onKey"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="7" lineNum="37" parent="globals/StartTrainerDelegate" pc="268435676" symbol="onKey"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="7" lineNum="39" parent="globals/StartTrainerDelegate" pc="268435681" symbol="onKey"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="8" lineNum="13" parent="globals/StartTrainerApp" pc="268435683" symbol="getInitialView"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="8" lineNum="14" parent="globals/StartTrainerApp" pc="268435685" symbol="getInitialView"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="8" lineNum="15" parent="globals/StartTrainerApp" pc="268435710" symbol="getInitialView"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="9" lineNum="9" parent="globals/StartTrainerApp" pc="268435749" symbol="initialize"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="9" lineNum="10" parent="globals/StartTrainerApp" pc="268435751" symbol="initialize"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="63" parent="globals/StartTrainerView" pc="268435764" symbol="updateRoundState"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="64" parent="globals/StartTrainerView" pc="268435767" symbol="updateRoundState"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="67" parent="globals/StartTrainerView" pc="268435804" symbol="updateRoundState"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="70" parent="globals/StartTrainerView" pc="268435808" symbol="updateRoundState"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="71" parent="globals/StartTrainerView" pc="268435815" symbol="updateRoundState"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="73" parent="globals/StartTrainerView" pc="268435839" symbol="updateRoundState"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="74" parent="globals/StartTrainerView" pc="268435852" symbol="updateRoundState"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="75" parent="globals/StartTrainerView" pc="268435862" symbol="updateRoundState"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="76" parent="globals/StartTrainerView" pc="268435868" symbol="updateRoundState"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="77" parent="globals/StartTrainerView" pc="268435880" symbol="updateRoundState"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="78" parent="globals/StartTrainerView" pc="268435901" symbol="updateRoundState"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="79" parent="globals/StartTrainerView" pc="268435906" symbol="updateRoundState"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="80" parent="globals/StartTrainerView" pc="268435918" symbol="updateRoundState"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="81" parent="globals/StartTrainerView" pc="268435927" symbol="updateRoundState"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="82" parent="globals/StartTrainerView" pc="268435935" symbol="updateRoundState"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="86" parent="globals/StartTrainerView" pc="268435965" symbol="updateRoundState"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="94" parent="globals/StartTrainerView" pc="268436038" symbol="updateRoundState"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="11" lineNum="59" parent="globals/StartTrainerView" pc="268436051" symbol="compute"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="11" lineNum="60" parent="globals/StartTrainerView" pc="268436053" symbol="compute"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="40" parent="globals/StartTrainerView" pc="268436061" symbol="debugButtonTap"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="41" parent="globals/StartTrainerView" pc="268436064" symbol="debugButtonTap"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="47" parent="globals/StartTrainerView" pc="268436150" symbol="debugButtonTap"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="56" parent="globals/StartTrainerView" pc="268436276" symbol="debugButtonTap"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="13" lineNum="27" parent="globals/StartTrainerView" pc="268436279" symbol="startSession"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="13" lineNum="28" parent="globals/StartTrainerView" pc="268436281" symbol="startSession"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="13" lineNum="29" parent="globals/StartTrainerView" pc="268436299" symbol="startSession"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="13" lineNum="30" parent="globals/StartTrainerView" pc="268436316" symbol="startSession"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="13" lineNum="31" parent="globals/StartTrainerView" pc="268436339" symbol="startSession"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="13" lineNum="32" parent="globals/StartTrainerView" pc="268436347" symbol="startSession"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="13" lineNum="33" parent="globals/StartTrainerView" pc="268436355" symbol="startSession"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="13" lineNum="34" parent="globals/StartTrainerView" pc="268436367" symbol="startSession"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="14" lineNum="22" parent="globals/StartTrainerView" pc="268436398" symbol="initialize"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="14" lineNum="23" parent="globals/StartTrainerView" pc="268436400" symbol="initialize"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="14" lineNum="24" parent="globals/StartTrainerView" pc="268436412" symbol="initialize"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="98" parent="globals/StartTrainerView" pc="268436436" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="99" parent="globals/StartTrainerView" pc="268436439" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="100" parent="globals/StartTrainerView" pc="268436446" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="106" parent="globals/StartTrainerView" pc="268436506" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="107" parent="globals/StartTrainerView" pc="268436518" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="108" parent="globals/StartTrainerView" pc="268436527" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="109" parent="globals/StartTrainerView" pc="268436536" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="110" parent="globals/StartTrainerView" pc="268436543" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="111" parent="globals/StartTrainerView" pc="268436546" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="113" parent="globals/StartTrainerView" pc="268436553" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="114" parent="globals/StartTrainerView" pc="268436567" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="115" parent="globals/StartTrainerView" pc="268436574" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="116" parent="globals/StartTrainerView" pc="268436584" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="117" parent="globals/StartTrainerView" pc="268436598" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="118" parent="globals/StartTrainerView" pc="268436605" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="119" parent="globals/StartTrainerView" pc="268436614" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="120" parent="globals/StartTrainerView" pc="268436628" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="123" parent="globals/StartTrainerView" pc="268436638" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="125" parent="globals/StartTrainerView" pc="268436652" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="127" parent="globals/StartTrainerView" pc="268436668" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="128" parent="globals/StartTrainerView" pc="268436681" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="137" parent="globals/StartTrainerView" pc="268436704" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="138" parent="globals/StartTrainerView" pc="268436717" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="139" parent="globals/StartTrainerView" pc="268436749" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="140" parent="globals/StartTrainerView" pc="268436753" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="141" parent="globals/StartTrainerView" pc="268436763" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="142" parent="globals/StartTrainerView" pc="268436778" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="143" parent="globals/StartTrainerView" pc="268436793" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="144" parent="globals/StartTrainerView" pc="268436808" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="146" parent="globals/StartTrainerView" pc="268436823" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="147" parent="globals/StartTrainerView" pc="268436837" symbol="onUpdate"/>
-        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="153" parent="globals/StartTrainerView" pc="268436861" symbol="onUpdate"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="6" lineNum="49" parent="globals/StartTrainerDelegate" pc="268435619" symbol="onTap"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="6" lineNum="50" parent="globals/StartTrainerDelegate" pc="268435631" symbol="onTap"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="7" lineNum="30" parent="globals/StartTrainerDelegate" pc="268435633" symbol="onKey"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="7" lineNum="31" parent="globals/StartTrainerDelegate" pc="268435635" symbol="onKey"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="7" lineNum="34" parent="globals/StartTrainerDelegate" pc="268435667" symbol="onKey"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="7" lineNum="35" parent="globals/StartTrainerDelegate" pc="268435680" symbol="onKey"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="7" lineNum="36" parent="globals/StartTrainerDelegate" pc="268435698" symbol="onKey"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="7" lineNum="37" parent="globals/StartTrainerDelegate" pc="268435710" symbol="onKey"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="7" lineNum="39" parent="globals/StartTrainerDelegate" pc="268435715" symbol="onKey"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="8" lineNum="13" parent="globals/StartTrainerApp" pc="268435717" symbol="getInitialView"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="8" lineNum="14" parent="globals/StartTrainerApp" pc="268435719" symbol="getInitialView"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="8" lineNum="15" parent="globals/StartTrainerApp" pc="268435744" symbol="getInitialView"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="9" lineNum="9" parent="globals/StartTrainerApp" pc="268435783" symbol="initialize"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" id="9" lineNum="10" parent="globals/StartTrainerApp" pc="268435785" symbol="initialize"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="46" parent="globals/StartTrainerView" pc="268435798" symbol="onLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="47" parent="globals/StartTrainerView" pc="268435800" symbol="onLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="48" parent="globals/StartTrainerView" pc="268435831" symbol="onLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="49" parent="globals/StartTrainerView" pc="268435862" symbol="onLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="50" parent="globals/StartTrainerView" pc="268435893" symbol="onLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="52" parent="globals/StartTrainerView" pc="268435924" symbol="onLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="10" lineNum="53" parent="globals/StartTrainerView" pc="268435932" symbol="onLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="11" lineNum="56" parent="globals/StartTrainerView" pc="268435940" symbol="updateLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="11" lineNum="57" parent="globals/StartTrainerView" pc="268435943" symbol="updateLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="11" lineNum="58" parent="globals/StartTrainerView" pc="268435957" symbol="updateLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="11" lineNum="61" parent="globals/StartTrainerView" pc="268435961" symbol="updateLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="11" lineNum="62" parent="globals/StartTrainerView" pc="268435968" symbol="updateLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="11" lineNum="63" parent="globals/StartTrainerView" pc="268435982" symbol="updateLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="11" lineNum="64" parent="globals/StartTrainerView" pc="268435992" symbol="updateLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="11" lineNum="65" parent="globals/StartTrainerView" pc="268436006" symbol="updateLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="11" lineNum="66" parent="globals/StartTrainerView" pc="268436016" symbol="updateLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="11" lineNum="67" parent="globals/StartTrainerView" pc="268436030" symbol="updateLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="11" lineNum="70" parent="globals/StartTrainerView" pc="268436040" symbol="updateLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="11" lineNum="71" parent="globals/StartTrainerView" pc="268436046" symbol="updateLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="11" lineNum="72" parent="globals/StartTrainerView" pc="268436057" symbol="updateLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="76" parent="globals/StartTrainerView" pc="268436073" symbol="updateRoundState"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="77" parent="globals/StartTrainerView" pc="268436076" symbol="updateRoundState"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="80" parent="globals/StartTrainerView" pc="268436113" symbol="updateRoundState"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="83" parent="globals/StartTrainerView" pc="268436117" symbol="updateRoundState"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="84" parent="globals/StartTrainerView" pc="268436124" symbol="updateRoundState"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="86" parent="globals/StartTrainerView" pc="268436148" symbol="updateRoundState"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="87" parent="globals/StartTrainerView" pc="268436161" symbol="updateRoundState"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="88" parent="globals/StartTrainerView" pc="268436171" symbol="updateRoundState"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="89" parent="globals/StartTrainerView" pc="268436177" symbol="updateRoundState"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="90" parent="globals/StartTrainerView" pc="268436189" symbol="updateRoundState"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="91" parent="globals/StartTrainerView" pc="268436210" symbol="updateRoundState"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="92" parent="globals/StartTrainerView" pc="268436215" symbol="updateRoundState"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="93" parent="globals/StartTrainerView" pc="268436227" symbol="updateRoundState"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="94" parent="globals/StartTrainerView" pc="268436236" symbol="updateRoundState"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="95" parent="globals/StartTrainerView" pc="268436244" symbol="updateRoundState"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="99" parent="globals/StartTrainerView" pc="268436274" symbol="updateRoundState"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="12" lineNum="107" parent="globals/StartTrainerView" pc="268436347" symbol="updateRoundState"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="13" lineNum="41" parent="globals/StartTrainerView" pc="268436360" symbol="compute"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="13" lineNum="42" parent="globals/StartTrainerView" pc="268436362" symbol="compute"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="13" lineNum="43" parent="globals/StartTrainerView" pc="268436369" symbol="compute"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="14" lineNum="28" parent="globals/StartTrainerView" pc="268436377" symbol="startSession"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="14" lineNum="29" parent="globals/StartTrainerView" pc="268436379" symbol="startSession"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="14" lineNum="30" parent="globals/StartTrainerView" pc="268436397" symbol="startSession"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="14" lineNum="31" parent="globals/StartTrainerView" pc="268436414" symbol="startSession"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="14" lineNum="32" parent="globals/StartTrainerView" pc="268436437" symbol="startSession"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="14" lineNum="33" parent="globals/StartTrainerView" pc="268436445" symbol="startSession"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="14" lineNum="34" parent="globals/StartTrainerView" pc="268436453" symbol="startSession"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="14" lineNum="35" parent="globals/StartTrainerView" pc="268436465" symbol="startSession"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="23" parent="globals/StartTrainerView" pc="268436496" symbol="initialize"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="24" parent="globals/StartTrainerView" pc="268436498" symbol="initialize"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="15" lineNum="25" parent="globals/StartTrainerView" pc="268436510" symbol="initialize"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="16" lineNum="111" parent="globals/StartTrainerView" pc="268436534" symbol="onUpdate"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" id="16" lineNum="112" parent="globals/StartTrainerView" pc="268436536" symbol="onUpdate"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/bin/gen/006-B4536-00/source/Rez.mcgen" id="17" lineNum="33" parent="globals/Rez/Layouts" pc="268436557" symbol="GoLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/bin/gen/006-B4536-00/source/Rez.mcgen" id="17" lineNum="34" parent="globals/Rez/Layouts" pc="268436568" symbol="GoLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/bin/gen/006-B4536-00/source/Rez.mcgen" id="17" lineNum="36" parent="globals/Rez/Layouts" pc="268436577" symbol="GoLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/bin/gen/006-B4536-00/source/Rez.mcgen" id="17" lineNum="38" parent="globals/Rez/Layouts" pc="268436666" symbol="GoLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/bin/gen/006-B4536-00/source/Rez.mcgen" id="17" lineNum="40" parent="globals/Rez/Layouts" pc="268436788" symbol="GoLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/bin/gen/006-B4536-00/source/Rez.mcgen" id="18" lineNum="23" parent="globals/Rez/Layouts" pc="268436803" symbol="WaitingLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/bin/gen/006-B4536-00/source/Rez.mcgen" id="18" lineNum="24" parent="globals/Rez/Layouts" pc="268436814" symbol="WaitingLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/bin/gen/006-B4536-00/source/Rez.mcgen" id="18" lineNum="26" parent="globals/Rez/Layouts" pc="268436823" symbol="WaitingLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/bin/gen/006-B4536-00/source/Rez.mcgen" id="18" lineNum="28" parent="globals/Rez/Layouts" pc="268436912" symbol="WaitingLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/bin/gen/006-B4536-00/source/Rez.mcgen" id="18" lineNum="30" parent="globals/Rez/Layouts" pc="268437034" symbol="WaitingLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/bin/gen/006-B4536-00/source/Rez.mcgen" id="19" lineNum="43" parent="globals/Rez/Layouts" pc="268437049" symbol="FinishedLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/bin/gen/006-B4536-00/source/Rez.mcgen" id="19" lineNum="44" parent="globals/Rez/Layouts" pc="268437060" symbol="FinishedLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/bin/gen/006-B4536-00/source/Rez.mcgen" id="19" lineNum="46" parent="globals/Rez/Layouts" pc="268437069" symbol="FinishedLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/bin/gen/006-B4536-00/source/Rez.mcgen" id="19" lineNum="48" parent="globals/Rez/Layouts" pc="268437158" symbol="FinishedLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/bin/gen/006-B4536-00/source/Rez.mcgen" id="19" lineNum="50" parent="globals/Rez/Layouts" pc="268437280" symbol="FinishedLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/bin/gen/006-B4536-00/source/Rez.mcgen" id="20" lineNum="13" parent="globals/Rez/Layouts" pc="268437295" symbol="ReadyLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/bin/gen/006-B4536-00/source/Rez.mcgen" id="20" lineNum="14" parent="globals/Rez/Layouts" pc="268437306" symbol="ReadyLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/bin/gen/006-B4536-00/source/Rez.mcgen" id="20" lineNum="16" parent="globals/Rez/Layouts" pc="268437315" symbol="ReadyLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/bin/gen/006-B4536-00/source/Rez.mcgen" id="20" lineNum="18" parent="globals/Rez/Layouts" pc="268437404" symbol="ReadyLayout"/>
+        <entry filename="/Users/malgorzatamazurek/Projects/start-trainer/bin/gen/006-B4536-00/source/Rez.mcgen" id="20" lineNum="20" parent="globals/Rez/Layouts" pc="268437526" symbol="ReadyLayout"/>
     </pcToLineNum>
     <symbolTable>
         <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry field="true" id="8389346" symbol="text"/>
+        <entry field="true" id="13" symbol="mFinishedLayout"/>
+        <entry id="28" method="true" symbol="WaitingLayout"/>
         <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
-        <entry id="5" object="true" symbol="StartTrainerApp"/>
-        <entry field="true" id="11" symbol="mButtonLeft"/>
-        <entry id="19" method="true" symbol="startSession"/>
+        <entry id="6" object="true" symbol="StartTrainerApp"/>
+        <entry id="25" method="true" symbol="FinishedLayout"/>
+        <entry id="21" method="true" symbol="startSession"/>
         <entry id="8391336" symbol="repeatCount"/>
-        <entry field="true" id="13" symbol="mButtonTop"/>
         <entry field="true" id="8388611" module="true" symbol="Toybox"/>
-        <entry field="true" id="12" symbol="mButtonRight"/>
-        <entry id="20" method="true" symbol="updateRoundState"/>
-        <entry field="true" id="8" symbol="mView"/>
-        <entry field="true" id="22" symbol="AppName"/>
-        <entry id="4" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="23" method="true" symbol="updateRoundState"/>
+        <entry field="true" id="9" symbol="mView"/>
+        <entry field="true" id="29" symbol="AppName"/>
+        <entry id="5" module="true" symbol="globals/Rez/Strings"/>
         <entry id="8388631" module="true" symbol="Activity"/>
         <entry id="8388648" module="true" symbol="WatchUi"/>
-        <entry field="true" id="10" symbol="mButtonBottom"/>
         <entry id="2" module="true" symbol="globals/Rez"/>
-        <entry id="6" object="true" symbol="StartTrainerDelegate"/>
+        <entry id="7" object="true" symbol="StartTrainerDelegate"/>
         <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry field="true" id="8389065" symbol="locY"/>
+        <entry field="true" id="8389064" symbol="locX"/>
         <entry id="8391338" symbol="toneProfile"/>
         <entry id="8388771" module="true" object="true" symbol="Drawables"/>
-        <entry id="7" object="true" symbol="StartTrainerView"/>
-        <entry field="true" id="17" symbol="mSignalSecond"/>
+        <entry id="8389348" symbol="font"/>
+        <entry id="4" module="true" symbol="globals/Rez/Layouts"/>
+        <entry id="8" object="true" symbol="StartTrainerView"/>
+        <entry id="8389122" method="true" symbol="onLayout"/>
+        <entry id="8389349" symbol="justification"/>
+        <entry field="true" id="18" symbol="mSignalSecond"/>
         <entry id="8389137" method="true" symbol="compute"/>
         <entry id="8389098" method="true" symbol="onTap"/>
-        <entry field="true" id="15" symbol="mRoundStartTime"/>
+        <entry field="true" id="16" symbol="mRoundStartTime"/>
+        <entry field="true" id="11" symbol="mCurrentLayout"/>
         <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="26" method="true" symbol="GoLayout"/>
+        <entry id="22" method="true" symbol="updateLayout"/>
+        <entry id="27" method="true" symbol="ReadyLayout"/>
         <entry id="8388644" module="true" symbol="System"/>
-        <entry field="true" id="16" symbol="mSignalPlayed"/>
+        <entry field="true" id="17" symbol="mSignalPlayed"/>
         <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry field="true" id="14" symbol="mGoLayout"/>
         <entry id="8388640" module="true" symbol="Lang"/>
-        <entry field="true" id="21" symbol="LauncherIcon"/>
+        <entry field="true" id="15" symbol="mReadyLayout"/>
+        <entry field="true" id="24" symbol="LauncherIcon"/>
         <entry id="8388610" symbol="statics"/>
-        <entry field="true" id="14" symbol="mElapsedSeconds"/>
+        <entry field="true" id="12" symbol="mElapsedSeconds"/>
         <entry id="8389350" module="true" symbol="globals"/>
-        <entry field="true" id="18" symbol="mState"/>
+        <entry field="true" id="19" symbol="mState"/>
         <entry id="8388770" module="true" object="true" symbol="Strings"/>
         <entry id="8388702" method="true" symbol="initialize"/>
-        <entry id="9" method="true" symbol="debugButtonTap"/>
         <entry id="8388641" module="true" symbol="Math"/>
         <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry field="true" id="8389347" symbol="color"/>
         <entry id="8389097" method="true" symbol="onKey"/>
+        <entry id="10" module="true" symbol="Layouts"/>
         <entry id="8388636" module="true" symbol="Attention"/>
+        <entry field="true" id="8389743" symbol="backgroundColor"/>
+        <entry field="true" id="20" symbol="mWaitingLayout"/>
         <entry id="8388635" module="true" symbol="Application"/>
     </symbolTable>
     <localVars>
         <entry arg="true" endPc="268435539" name="view" stackId="1" startPc="268435516"/>
-        <entry arg="true" endPc="268435598" name="clickEvent" stackId="1" startPc="268435540"/>
-        <entry endPc="268435598" name="coordinates" stackId="2" startPc="268435543"/>
-        <entry endPc="268435598" name="handled" stackId="3" startPc="268435543"/>
-        <entry arg="true" endPc="268435682" name="keyEvent" stackId="1" startPc="268435599"/>
-        <entry endPc="268436049" name="roundStartTime" stackId="1" startPc="268435767"/>
-        <entry endPc="268436049" name="signalReached" stackId="2" startPc="268435767"/>
-        <entry endPc="268436049" name="beforeDeadline" stackId="3" startPc="268435767"/>
-        <entry arg="true" endPc="268436060" name="info" stackId="1" startPc="268436051"/>
-        <entry arg="true" endPc="268436278" name="x" stackId="1" startPc="268436061"/>
-        <entry arg="true" endPc="268436278" name="y" stackId="2" startPc="268436061"/>
-        <entry endPc="268436278" name="hit" stackId="3" startPc="268436064"/>
-        <entry arg="true" endPc="268436923" name="dc" stackId="1" startPc="268436436"/>
-        <entry endPc="268436922" name="centerX" stackId="2" startPc="268436439"/>
-        <entry endPc="268436922" name="fieldWidth" stackId="3" startPc="268436439"/>
-        <entry endPc="268436922" name="fieldHeight" stackId="4" startPc="268436439"/>
-        <entry endPc="268436922" name="headline" stackId="5" startPc="268436439"/>
-        <entry endPc="268436922" name="backgroundColor" stackId="6" startPc="268436439"/>
-        <entry endPc="268436922" name="foregroundColor" stackId="7" startPc="268436439"/>
-        <entry endPc="268436919" name="buttonWidth" stackId="8" startPc="268436717"/>
-        <entry endPc="268436919" name="buttonHeight" stackId="9" startPc="268436717"/>
-        <entry endPc="268436919" name="buttonCenterY" stackId="10" startPc="268436717"/>
+        <entry arg="true" endPc="268435632" name="clickEvent" stackId="1" startPc="268435540"/>
+        <entry endPc="268435632" name="coordinates" stackId="2" startPc="268435543"/>
+        <entry arg="true" endPc="268435716" name="keyEvent" stackId="1" startPc="268435633"/>
+        <entry arg="true" endPc="268435939" name="dc" stackId="1" startPc="268435798"/>
+        <entry endPc="268436071" name="layout" stackId="1" startPc="268435943"/>
+        <entry endPc="268436358" name="roundStartTime" stackId="1" startPc="268436076"/>
+        <entry endPc="268436358" name="signalReached" stackId="2" startPc="268436076"/>
+        <entry endPc="268436358" name="beforeDeadline" stackId="3" startPc="268436076"/>
+        <entry arg="true" endPc="268436376" name="info" stackId="1" startPc="268436360"/>
+        <entry arg="true" endPc="268436556" name="dc" stackId="1" startPc="268436534"/>
+        <entry arg="true" endPc="268436802" name="dc" stackId="1" startPc="268436557"/>
+        <entry endPc="268436802" name="rez_cmp_local_var_dc_getWidth" stackId="2" startPc="268436568"/>
+        <entry endPc="268436802" name="rez_cmp_local_text_1182493329" stackId="3" startPc="268436568"/>
+        <entry endPc="268436802" name="rez_cmp_local_text_1301674577" stackId="4" startPc="268436568"/>
+        <entry arg="true" endPc="268437048" name="dc" stackId="1" startPc="268436803"/>
+        <entry endPc="268437048" name="rez_cmp_local_var_dc_getWidth" stackId="2" startPc="268436814"/>
+        <entry endPc="268437048" name="rez_cmp_local_text_8374157491" stackId="3" startPc="268436814"/>
+        <entry endPc="268437048" name="rez_cmp_local_text_1429538713" stackId="4" startPc="268436814"/>
+        <entry arg="true" endPc="268437294" name="dc" stackId="1" startPc="268437049"/>
+        <entry endPc="268437294" name="rez_cmp_local_var_dc_getWidth" stackId="2" startPc="268437060"/>
+        <entry endPc="268437294" name="rez_cmp_local_text_1638067850" stackId="3" startPc="268437060"/>
+        <entry endPc="268437294" name="rez_cmp_local_text_1279751870" stackId="4" startPc="268437060"/>
+        <entry arg="true" endPc="268437540" name="dc" stackId="1" startPc="268437295"/>
+        <entry endPc="268437540" name="rez_cmp_local_var_dc_getWidth" stackId="2" startPc="268437306"/>
+        <entry endPc="268437540" name="rez_cmp_local_text_1193959466" stackId="3" startPc="268437306"/>
+        <entry endPc="268437540" name="rez_cmp_local_text_1139614796" stackId="4" startPc="268437306"/>
     </localVars>
     <deviceInfo deviceVersion="69f9c27a08d175c50b86464a70c24d15718945cb" partNumber="006-B4536-00"/>
     <annotations>
@@ -170,13 +196,14 @@
         <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
     </annotations>
     <dataEntryOffsetMappings>
-        <dataEntry label="globals" offset="49" parentId="" symbolId="globals" type="module"/>
-        <dataEntry label="globals/StartTrainerDelegate" offset="116" parentId="globals" symbolId="StartTrainerDelegate" type="class"/>
-        <dataEntry label="globals/Rez" offset="187" parentId="globals" symbolId="Rez" type="module"/>
-        <dataEntry label="globals/StartTrainerApp" offset="231" parentId="globals" symbolId="StartTrainerApp" type="class"/>
-        <dataEntry label="globals/StartTrainerView" offset="293" parentId="globals" symbolId="StartTrainerView" type="class"/>
-        <dataEntry label="globals/Rez/Drawables" offset="463" parentId="Rez" symbolId="Drawables" type="module"/>
-        <dataEntry label="globals/Rez/Strings" offset="498" parentId="Rez" symbolId="Strings" type="module"/>
+        <dataEntry label="globals" offset="58" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/StartTrainerDelegate" offset="125" parentId="globals" symbolId="StartTrainerDelegate" type="class"/>
+        <dataEntry label="globals/Rez" offset="196" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/StartTrainerApp" offset="249" parentId="globals" symbolId="StartTrainerApp" type="class"/>
+        <dataEntry label="globals/StartTrainerView" offset="311" parentId="globals" symbolId="StartTrainerView" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="499" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Layouts" offset="534" parentId="Rez" symbolId="Layouts" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="596" parentId="Rez" symbolId="Strings" type="module"/>
     </dataEntryOffsetMappings>
     <functions>
         <functionEntry accessMode="public" endPc="268435471" name="&lt;init&gt;" parent="StartTrainerDelegate" startPc="268435460">
@@ -195,45 +222,66 @@
             <param id="view"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435598" name="onTap" parent="StartTrainerDelegate" startPc="268435540">
+        <functionEntry accessMode="public" endPc="268435632" name="onTap" parent="StartTrainerDelegate" startPc="268435540">
             <param id="clickEvent"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435682" name="onKey" parent="StartTrainerDelegate" startPc="268435599">
+        <functionEntry accessMode="public" endPc="268435716" name="onKey" parent="StartTrainerDelegate" startPc="268435633">
             <param id="keyEvent"/>
             <documentation/>
         </functionEntry>
         <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
             <documentation/>
         </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Layouts">
+            <documentation/>
+        </functionEntry>
         <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435748" name="getInitialView" parent="StartTrainerApp" startPc="268435683">
+        <functionEntry accessMode="public" endPc="268435782" name="getInitialView" parent="StartTrainerApp" startPc="268435717">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435763" name="initialize" parent="StartTrainerApp" startPc="268435749">
+        <functionEntry accessMode="public" endPc="268435797" name="initialize" parent="StartTrainerApp" startPc="268435783">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436050" name="updateRoundState" parent="StartTrainerView" startPc="268435764">
+        <functionEntry accessMode="public" endPc="268435939" name="onLayout" parent="StartTrainerView" startPc="268435798">
+            <param id="dc"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436060" name="compute" parent="StartTrainerView" startPc="268436051">
+        <functionEntry accessMode="public" endPc="268436072" name="updateLayout" parent="StartTrainerView" startPc="268435940">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436359" name="updateRoundState" parent="StartTrainerView" startPc="268436073">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436376" name="compute" parent="StartTrainerView" startPc="268436360">
             <param id="info"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436278" name="debugButtonTap" parent="StartTrainerView" startPc="268436061">
-            <param id="x"/>
-            <param id="y"/>
+        <functionEntry accessMode="public" endPc="268436495" name="startSession" parent="StartTrainerView" startPc="268436377">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436397" name="startSession" parent="StartTrainerView" startPc="268436279">
+        <functionEntry accessMode="public" endPc="268436533" name="initialize" parent="StartTrainerView" startPc="268436496">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436435" name="initialize" parent="StartTrainerView" startPc="268436398">
+        <functionEntry accessMode="public" endPc="268436556" name="onUpdate" parent="StartTrainerView" startPc="268436534">
+            <param id="dc"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436923" name="onUpdate" parent="StartTrainerView" startPc="268436436">
+        <functionEntry accessMode="public" endPc="268436802" name="GoLayout" parent="Layouts" startPc="268436557">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437048" name="WaitingLayout" parent="Layouts" startPc="268436803">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437294" name="FinishedLayout" parent="Layouts" startPc="268437049">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437540" name="ReadyLayout" parent="Layouts" startPc="268437295">
             <param id="dc"/>
             <documentation/>
         </functionEntry>

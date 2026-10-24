@@ -41,10 +41,12 @@ class StartTrainerDelegate extends WatchUi.InputDelegate {
 
     function onTap(clickEvent as WatchUi.ClickEvent) as Boolean {
         var coordinates = clickEvent.getCoordinates();
-        var handled = mView.debugButtonTap(coordinates[0], coordinates[1]);
-        if (handled) {
-            mView.startSession();
-        }
-        return handled;
+        System.println(
+            "StartTrainer: tap type=" + clickEvent.getType().toString() +
+            " x=" + coordinates[0].toString() +
+            " y=" + coordinates[1].toString()
+        );
+        mView.startSession();
+        return true;
     }
 }

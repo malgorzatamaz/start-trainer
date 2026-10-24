@@ -145,9 +145,9 @@ _Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerApp_mc_30_60_
     }
     [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc"; @line = 42; @symbol_functiondef = [onTap,42,13,18]; @symbol_param<0> = [clickEvent,42,19,29]; @symbol_param<0>_type<0> = [WatchUi,42,33,40]; @symbol_param<0>_type<1> = [ClickEvent,42,41,51]; @symbol_return<0> = [Boolean,42,56,63]; ]
     function onTap(clickEvent as WatchUi.ClickEvent) as Boolean {
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerApp_mc_42_64_49_4_start:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerApp_mc_42_64_51_4_start:
 [ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" 43 8 ]
-        [ "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerApp_mc_42_64_49_4_start" "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerApp_mc_42_64_49_4_stop" ]
+        [ "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerApp_mc_42_64_51_4_start" "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerApp_mc_42_64_51_4_stop" ]
         %coordinates.1 = local;
         symbol [ coordinates %coordinates.1 43 12 23 ];
         %tmp.1 = lgetv %clickEvent;
@@ -158,45 +158,51 @@ _Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerApp_mc_42_64_
         lputv %coordinates.1 %tmp.3;
         symbol [ coordinates %coordinates.1 43 12 23 ];
 [ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" 44 8 ]
-        [ "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerApp_mc_42_64_49_4_start" "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerApp_mc_42_64_49_4_stop" ]
-        %handled.2 = local;
-        symbol [ handled %handled.2 44 12 19 ];
-        symbol [ mView %tmp.5 44 22 27 ];
-        %tmp.5 = getv ? :mView;
-        symbol [ debugButtonTap %tmp.6 44 28 42 ];
-        %tmp.6 = getv function %tmp.5 :debugButtonTap;
-        %tmp.7 = lgetv %coordinates.1;
-        symbol [ coordinates %tmp.7 44 43 54 ];
-        %tmp.8 = 0;
-        %tmp.9 = agetv %tmp.7 %tmp.8;
-        %tmp.10 = lgetv %coordinates.1;
-        symbol [ coordinates %tmp.10 44 59 70 ];
-        %tmp.11 = 1;
-        %tmp.12 = agetv %tmp.10 %tmp.11;
-        %tmp.13 = invoke %tmp.5 %tmp.6(%tmp.9, %tmp.12);
-        lputv %handled.2 %tmp.13;
-        symbol [ handled %handled.2 44 12 19 ];
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" 45 8 ]
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerApp_mc_45_8_47_8_if_stmt:
-        %tmp.14 = lgetv %handled.2;
-        symbol [ handled %tmp.14 45 12 19 ];
-        bf %tmp.14 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerApp_mc_45_8_47_8_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerApp_mc_45_8_47_8_if_true:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerApp_mc_45_21_47_8_start:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" 46 12 ]
-        symbol [ mView %tmp.16 46 12 17 ];
-        %tmp.16 = getv ? :mView;
-        symbol [ startSession %tmp.17 46 18 30 ];
-        %tmp.17 = getv function %tmp.16 :startSession;
-        invoke %tmp.16 %tmp.17();
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerApp_mc_45_21_47_8_stop:
-        goto @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerApp_mc_45_8_47_8_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerApp_mc_45_8_47_8_if_end:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" 48 8 ]
-        %tmp.18 = lgetv %handled.2;
-        symbol [ handled %tmp.18 48 15 22 ];
-        ret %tmp.18;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerApp_mc_42_64_49_4_stop:
+        symbol [ System %tmp.4 44 8 14 ];
+        %tmp.4 = getm $.Toybox.System;
+        symbol [ println %tmp.5 44 15 22 ];
+        %tmp.5 = getv function %tmp.4 :println;
+        %tmp.6 = "StartTrainer: tap type=";
+        %tmp.7 = lgetv %clickEvent;
+        symbol [ clickEvent %tmp.7 45 40 50 ];
+        symbol [ getType %tmp.8 45 51 58 ];
+        %tmp.8 = getv function %tmp.7 :getType;
+        %tmp.9 = invoke %tmp.7 %tmp.8();
+        symbol [ toString %tmp.10 45 61 69 ];
+        %tmp.10 = getv function %tmp.9 :toString;
+        %tmp.11 = invoke %tmp.9 %tmp.10();
+        %tmp.12 = add %tmp.6 %tmp.11;
+        %tmp.13 = " x=";
+        %tmp.14 = add %tmp.12 %tmp.13;
+        %tmp.15 = lgetv %coordinates.1;
+        symbol [ coordinates %tmp.15 46 20 31 ];
+        %tmp.16 = 0;
+        %tmp.17 = agetv %tmp.15 %tmp.16;
+        symbol [ toString %tmp.18 46 35 43 ];
+        %tmp.18 = getv function %tmp.17 :toString;
+        %tmp.19 = invoke %tmp.17 %tmp.18();
+        %tmp.20 = add %tmp.14 %tmp.19;
+        %tmp.21 = " y=";
+        %tmp.22 = add %tmp.20 %tmp.21;
+        %tmp.23 = lgetv %coordinates.1;
+        symbol [ coordinates %tmp.23 47 20 31 ];
+        %tmp.24 = 1;
+        %tmp.25 = agetv %tmp.23 %tmp.24;
+        symbol [ toString %tmp.26 47 35 43 ];
+        %tmp.26 = getv function %tmp.25 :toString;
+        %tmp.27 = invoke %tmp.25 %tmp.26();
+        %tmp.28 = add %tmp.22 %tmp.27;
+        invoke %tmp.4 %tmp.5(%tmp.28);
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" 49 8 ]
+        symbol [ mView %tmp.30 49 8 13 ];
+        %tmp.30 = getv ? :mView;
+        symbol [ startSession %tmp.31 49 14 26 ];
+        %tmp.31 = getv function %tmp.30 :startSession;
+        invoke %tmp.30 %tmp.31();
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc" 50 8 ]
+        %tmp.32 = true;
+        ret %tmp.32;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerApp_mc_42_64_51_4_stop:
     }
 }
 [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerApp.mc"; @line = 1; ]

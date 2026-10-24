@@ -14,10 +14,11 @@ class StartTrainerView extends WatchUi.DataField {
     var mSignalSecond as Number = 0;
     var mSignalPlayed as Boolean = false;
     var mState as String = "ready";
-    var mButtonLeft as Number = 0;
-    var mButtonTop as Number = 0;
-    var mButtonRight as Number = 0;
-    var mButtonBottom as Number = 0;
+    var mCurrentLayout as String? = null;
+    var mReadyLayout as Array<WatchUi.Drawable>? = null;
+    var mWaitingLayout as Array<WatchUi.Drawable>? = null;
+    var mGoLayout as Array<WatchUi.Drawable>? = null;
+    var mFinishedLayout as Array<WatchUi.Drawable>? = null;
 
     function initialize() {
         DataField.initialize();
@@ -37,27 +38,39 @@ class StartTrainerView extends WatchUi.DataField {
         );
     }
 
-    function debugButtonTap(x as Number, y as Number) as Boolean {
-        var hit = mButtonRight > mButtonLeft &&
-            mButtonBottom > mButtonTop &&
-            x >= mButtonLeft &&
-            x <= mButtonRight &&
-            y >= mButtonTop &&
-            y <= mButtonBottom;
-        System.println(
-            "StartTrainer: tap x=" + x.toString() +
-            " y=" + y.toString() +
-            " button=[" + mButtonLeft.toString() +
-            "," + mButtonTop.toString() +
-            "]-[" + mButtonRight.toString() +
-            "," + mButtonBottom.toString() +
-            "] hit=" + hit.toString()
-        );
-        return hit;
-    }
-
     function compute(info as Activity.Info) as Void {
         updateRoundState();
+        updateLayout();
+    }
+
+    function onLayout(dc as Dc) as Void {
+        mReadyLayout = $.Rez.Layouts.ReadyLayout(dc);
+        mWaitingLayout = $.Rez.Layouts.WaitingLayout(dc);
+        mGoLayout = $.Rez.Layouts.GoLayout(dc);
+        mFinishedLayout = $.Rez.Layouts.FinishedLayout(dc);
+
+        mCurrentLayout = null;
+        updateLayout();
+    }
+
+    function updateLayout() as Void {
+        if (mCurrentLayout == mState) {
+            return;
+        }
+
+        var layout = mReadyLayout;
+        if (mState == "waiting") {
+            layout = mWaitingLayout;
+        } else if (mState == "go") {
+            layout = mGoLayout;
+        } else if (mState == "finished") {
+            layout = mFinishedLayout;
+        }
+
+        if (layout != null) {
+            setLayout(layout);
+            mCurrentLayout = mState;
+        }
     }
 
     function updateRoundState() as Void {
@@ -96,67 +109,6 @@ class StartTrainerView extends WatchUi.DataField {
     }
 
     function onUpdate(dc as Dc) as Void {
-        updateRoundState();
-        System.println(
-            "StartTrainer: onUpdate state=" + mState +
-            " elapsedSeconds=" + mElapsedSeconds.toString() +
-            " signalSecond=" + mSignalSecond.toString()
-        );
-
-        var centerX = dc.getWidth() / 2;
-        var fieldWidth = dc.getWidth();
-        var fieldHeight = dc.getHeight();
-        var headline = "READY";
-        var backgroundColor = Graphics.COLOR_BLACK;
-        var foregroundColor = Graphics.COLOR_WHITE;
-
-        if (mState == "waiting") {
-            headline = "WAIT";
-            backgroundColor = Graphics.COLOR_RED;
-        } else if (mState == "go") {
-            headline = "GO!";
-            backgroundColor = Graphics.COLOR_GREEN;
-        } else if (mState == "finished") {
-            headline = "DONE";
-        }
-
-        dc.setColor(foregroundColor, backgroundColor);
-        dc.clear();
-        dc.fillRectangle(0, 0, fieldWidth, fieldHeight);
-
-        if (dc.getHeight() >= 50) {
-            dc.drawText(
-                centerX,
-                8,
-                Graphics.FONT_MEDIUM,
-                headline,
-                Graphics.TEXT_JUSTIFY_CENTER
-            );
-        }
-
-        if (dc.getHeight() >= 80) {
-            var buttonWidth = dc.getWidth() < 170 ? dc.getWidth() - 20 : 150;
-            var buttonHeight = 36;
-            var buttonCenterY = (fieldHeight * 68) / 100;
-            mButtonLeft = centerX - buttonWidth / 2;
-            mButtonRight = centerX + buttonWidth / 2;
-            mButtonTop = buttonCenterY - buttonHeight / 2;
-            mButtonBottom = buttonCenterY + buttonHeight / 2;
-
-            dc.setColor(foregroundColor, backgroundColor);
-            dc.drawRectangle(
-                mButtonLeft,
-                mButtonTop,
-                buttonWidth,
-                buttonHeight
-            );
-            dc.drawText(
-                centerX,
-                buttonCenterY,
-                Graphics.FONT_SMALL,
-                mState == "ready" || mState == "finished" ? "START" : "RESTART",
-                Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER
-            );
-        }
+        View.onUpdate(dc);
     }
 }
