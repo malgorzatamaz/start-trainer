@@ -1,6 +1,5 @@
 import Toybox.Application;
 import Toybox.Lang;
-import Toybox.System;
 import Toybox.WatchUi;
 
 class StartTrainerApp extends Application.AppBase {
@@ -28,11 +27,7 @@ class StartTrainerDelegate extends WatchUi.InputDelegate {
     }
 
     function onKey(keyEvent as WatchUi.KeyEvent) as Boolean {
-        System.println(
-            "StartTrainer: onKey key=" + keyEvent.getKey().toString()
-        );
         if (keyEvent.getKey() == WatchUi.KEY_ENTER) {
-            System.println("StartTrainer: Select pressed; requesting round");
             mView.startSession();
             return true;
         }
@@ -40,12 +35,6 @@ class StartTrainerDelegate extends WatchUi.InputDelegate {
     }
 
     function onTap(clickEvent as WatchUi.ClickEvent) as Boolean {
-        var coordinates = clickEvent.getCoordinates();
-        System.println(
-            "StartTrainer: tap type=" + clickEvent.getType().toString() +
-            " x=" + coordinates[0].toString() +
-            " y=" + coordinates[1].toString()
-        );
         mView.startSession();
         return true;
     }

@@ -7,18 +7,18 @@ import Toybox.System;
 import Toybox.WatchUi;
 
 class StartTrainerView extends WatchUi.DataField {
-    const SESSION_SECONDS = 30;
+    const SIGNAL_WINDOW_SECONDS = 20;
+    const MIN_SIGNAL_SECONDS = 5;
+    const GO_SECONDS = 5;
 
     var mRoundStartTime as Number? = null;
-    var mElapsedSeconds as Number = 0;
+    var mSignalTime as Number? = null;
     var mSignalSecond as Number = 0;
     var mSignalPlayed as Boolean = false;
     var mState as String = "ready";
-    var mCurrentLayout as String? = null;
-    var mReadyLayout as Array<WatchUi.Drawable>? = null;
-    var mWaitingLayout as Array<WatchUi.Drawable>? = null;
-    var mGoLayout as Array<WatchUi.Drawable>? = null;
-    var mFinishedLayout as Array<WatchUi.Drawable>? = null;
+    var mHeadline as String = "READY";
+    var mButtonLabel as String = "START";
+    var mBackgroundColor as Number = Graphics.COLOR_RED;
 
     function initialize() {
         DataField.initialize();
@@ -26,89 +26,86 @@ class StartTrainerView extends WatchUi.DataField {
     }
 
     function startSession() as Void {
-        System.println("StartTrainer: startSession requested");
         mRoundStartTime = System.getTimer();
-        mSignalSecond = (Math.rand() % (SESSION_SECONDS - 1)) + 1;
-        mElapsedSeconds = 0;
+        mSignalSecond = (Math.rand() %
+            (SIGNAL_WINDOW_SECONDS - MIN_SIGNAL_SECONDS)) +
+            MIN_SIGNAL_SECONDS;
+        mSignalTime = null;
         mSignalPlayed = false;
         mState = "waiting";
-        System.println(
-            "StartTrainer: round started signalSecond=" +
-            mSignalSecond.toString()
-        );
     }
 
     function compute(info as Activity.Info) as Void {
         updateRoundState();
-        updateLayout();
-    }
-
-    function onLayout(dc as Dc) as Void {
-        mReadyLayout = $.Rez.Layouts.ReadyLayout(dc);
-        mWaitingLayout = $.Rez.Layouts.WaitingLayout(dc);
-        mGoLayout = $.Rez.Layouts.GoLayout(dc);
-        mFinishedLayout = $.Rez.Layouts.FinishedLayout(dc);
-
-        mCurrentLayout = null;
-        updateLayout();
-    }
-
-    function updateLayout() as Void {
-        if (mCurrentLayout == mState) {
-            return;
-        }
-
-        var layout = mReadyLayout;
-        if (mState == "waiting") {
-            layout = mWaitingLayout;
-        } else if (mState == "go") {
-            layout = mGoLayout;
-        } else if (mState == "finished") {
-            layout = mFinishedLayout;
-        }
-
-        if (layout != null) {
-            setLayout(layout);
-            mCurrentLayout = mState;
-        }
+        updateDisplayState();
     }
 
     function updateRoundState() as Void {
         if (mRoundStartTime == null ||
-            mState == "ready" ||
-            mState == "finished") {
+            mState.equals("finished")) {
             return;
         }
 
         var roundStartTime = mRoundStartTime as Number;
-        mElapsedSeconds = (System.getTimer() - roundStartTime) / 1000;
+        var currentTime = System.getTimer();
+        var elapsedSeconds = (currentTime - roundStartTime) / 1000;
 
-        var signalReached = mElapsedSeconds >= mSignalSecond;
-        var beforeDeadline = mElapsedSeconds < SESSION_SECONDS;
-        if (!beforeDeadline) {
-            mState = "finished";
-            System.println("StartTrainer: state=finished");
-        } else if (signalReached) {
-            mState = "go";
-            if (!mSignalPlayed) {
-                mSignalPlayed = true;
-                System.println(
-                    "StartTrainer: state=go elapsedSeconds=" +
-                    mElapsedSeconds.toString()
-                );
-                Attention.playTone({
-                    :toneProfile => [
-                        new Attention.ToneProfile(2200, 1000)
-                    ],
-                    :repeatCount => 1
-                });
-            }
-        } else {
+        if (elapsedSeconds < mSignalSecond) {
             mState = "waiting";
+        } else if (!mSignalPlayed) {
+            mState = "go";
+            mSignalPlayed = true;
+            mSignalTime = currentTime;
+            Attention.playTone({
+                :toneProfile => [
+                    new Attention.ToneProfile(2000, 1000)
+                ],
+                :repeatCount => 1
+            });
+        } else if (mSignalTime != null &&
+            currentTime - (mSignalTime as Number) >= (GO_SECONDS * 1000)) {
+            mState = "finished";
+        } else {
+            mState = "go";
+        }
+    }
+
+    function updateDisplayState() as Void {
+        mHeadline = "READY";
+        mButtonLabel = "TAP ANYWHERE\nTO START";
+        mBackgroundColor = Graphics.COLOR_RED;
+
+        if (mState.equals("waiting")) {
+            mHeadline = "SET...";
+            mButtonLabel = "TAP TO\nRESTART";
+            mBackgroundColor = Graphics.COLOR_RED;
+        } else if (mState.equals("go")) {
+            mHeadline = "GO!";
+            mButtonLabel = "TAP TO\nRESTART";
+            mBackgroundColor = Graphics.COLOR_GREEN;
+        } else if (mState.equals("finished")) {
+            mHeadline = "READY";
+            mButtonLabel = "TAP ANYWHERE\nTO START";
+            mBackgroundColor = Graphics.COLOR_RED;
         }
     }
 
     function onUpdate(dc as Dc) as Void {
         View.onUpdate(dc);
+        var width = dc.getWidth();
+        var height = dc.getHeight();
+        var centerX = width / 2;
+        var centerY = height / 2;
+
+        dc.setColor(Graphics.COLOR_WHITE, mBackgroundColor);
+        dc.clear();
+        dc.setColor(Graphics.COLOR_WHITE, mBackgroundColor);
+        dc.drawText(
+            centerX,
+            centerY,
+            Graphics.FONT_MEDIUM,
+            mHeadline + "\n \n" + mButtonLabel,
+            Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER
+        );
     }
 }

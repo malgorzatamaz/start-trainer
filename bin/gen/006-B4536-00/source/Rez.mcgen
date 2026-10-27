@@ -9,48 +9,6 @@ module Rez {
         (:initialized) var LauncherIcon as ResourceId;
     } // Drawables
 
-    module Layouts {
-        function ReadyLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
-            var rez_cmp_local_var_dc_getWidth = dc.getWidth();
-
-            var rez_cmp_local_text_1193959466 = new WatchUi.Text({:color=>Graphics.COLOR_WHITE, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>8, :text=>"READY", :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_MEDIUM});
-
-            var rez_cmp_local_text_1139614796 = new WatchUi.Text({:backgroundColor=>Graphics.COLOR_DK_GRAY, :color=>Graphics.COLOR_WHITE, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>((dc.getHeight() - dc.getFontHeight(Graphics.FONT_SMALL)) * 0.5), :text=>"[ START ]", :justification=>Graphics.TEXT_JUSTIFY_CENTER|Graphics.TEXT_JUSTIFY_VCENTER, :font=>Graphics.FONT_SMALL});
-
-            return [rez_cmp_local_text_1193959466, rez_cmp_local_text_1139614796] as Array<WatchUi.Drawable>;
-        }
-
-        function WaitingLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
-            var rez_cmp_local_var_dc_getWidth = dc.getWidth();
-
-            var rez_cmp_local_text_8374157491 = new WatchUi.Text({:color=>Graphics.COLOR_WHITE, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>8, :text=>"WAIT", :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_MEDIUM});
-
-            var rez_cmp_local_text_1429538713 = new WatchUi.Text({:backgroundColor=>Graphics.COLOR_DK_GRAY, :color=>Graphics.COLOR_WHITE, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>((dc.getHeight() - dc.getFontHeight(Graphics.FONT_SMALL)) * 0.5), :text=>"[ RESTART ]", :justification=>Graphics.TEXT_JUSTIFY_CENTER|Graphics.TEXT_JUSTIFY_VCENTER, :font=>Graphics.FONT_SMALL});
-
-            return [rez_cmp_local_text_8374157491, rez_cmp_local_text_1429538713] as Array<WatchUi.Drawable>;
-        }
-
-        function GoLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
-            var rez_cmp_local_var_dc_getWidth = dc.getWidth();
-
-            var rez_cmp_local_text_1182493329 = new WatchUi.Text({:color=>Graphics.COLOR_WHITE, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>8, :text=>"GO!", :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_MEDIUM});
-
-            var rez_cmp_local_text_1301674577 = new WatchUi.Text({:backgroundColor=>Graphics.COLOR_DK_GRAY, :color=>Graphics.COLOR_WHITE, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>((dc.getHeight() - dc.getFontHeight(Graphics.FONT_SMALL)) * 0.5), :text=>"[ RESTART ]", :justification=>Graphics.TEXT_JUSTIFY_CENTER|Graphics.TEXT_JUSTIFY_VCENTER, :font=>Graphics.FONT_SMALL});
-
-            return [rez_cmp_local_text_1182493329, rez_cmp_local_text_1301674577] as Array<WatchUi.Drawable>;
-        }
-
-        function FinishedLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
-            var rez_cmp_local_var_dc_getWidth = dc.getWidth();
-
-            var rez_cmp_local_text_1638067850 = new WatchUi.Text({:color=>Graphics.COLOR_WHITE, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>8, :text=>"DONE", :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_MEDIUM});
-
-            var rez_cmp_local_text_1279751870 = new WatchUi.Text({:backgroundColor=>Graphics.COLOR_DK_GRAY, :color=>Graphics.COLOR_WHITE, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>((dc.getHeight() - dc.getFontHeight(Graphics.FONT_SMALL)) * 0.5), :text=>"[ START ]", :justification=>Graphics.TEXT_JUSTIFY_CENTER|Graphics.TEXT_JUSTIFY_VCENTER, :font=>Graphics.FONT_SMALL});
-
-            return [rez_cmp_local_text_1638067850, rez_cmp_local_text_1279751870] as Array<WatchUi.Drawable>;
-        }
-    } // Layouts
-
     module Strings {
         (:initialized) var AppName as ResourceId;
     } // Strings
