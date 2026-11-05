@@ -2,10 +2,11 @@
 
 A Garmin Connect IQ data field for competition-start practice. Add it to a
 running activity data screen and start the round using the on-screen button or
-the watch's Select button. The screen is red while waiting, then turns green
-and plays a two-tone whistle-like cue at a randomly chosen second from 1
-through 29. The round ends after 30 seconds. Press Start to run another round.
-The field redraws during the activity's regular data updates.
+the watch's Select button. The screen is red while waiting for a randomly
+chosen 5 to 6 seconds, then turns green for 5 seconds. At the start of the
+green phase, the field plays a tone and vibrates briefly when the device
+supports those features. Press Select or tap the screen to start another
+round. The field redraws during the activity's regular data updates.
 
 The round uses the app's monotonic timer and advances during the activity's
 regular data-field updates; it does not start or save the activity recording.

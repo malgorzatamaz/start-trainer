@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "monkeyc",
+      "request": "launch",
+      "name": "Run App (fēnix 8 Solar 47mm)",
+      "stopAtLaunch": false,
+      "device": "fenix8solar47mm"
+    },
+      {
+      "type": "monkeyc",
+      "request": "launch",
+      "name": "Run App (fēnix 7s)",
+      "stopAtLaunch": false,
+      "device": "fenix7s"
+    }
+  ]
+}

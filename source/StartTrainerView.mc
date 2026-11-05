@@ -56,17 +56,34 @@ class StartTrainerView extends WatchUi.DataField {
             mState = "go";
             mSignalPlayed = true;
             mSignalTime = currentTime;
-            Attention.playTone({
-                :toneProfile => [
-                    new Attention.ToneProfile(2000, 1000)
-                ],
-                :repeatCount => 1
-            });
+            playStartCue();
         } else if (mSignalTime != null &&
             currentTime - (mSignalTime as Number) >= (GO_SECONDS * 1000)) {
             mState = "finished";
         } else {
             mState = "go";
+        }
+    }
+
+    function playStartCue() as Void {
+        if (Attention has :playTone) {
+            // if (Attention has :ToneProfile) {
+            //     Attention.playTone({
+            //         :toneProfile => [
+            //             new Attention.ToneProfile(2000, 1000)
+            //         ],
+            //         :repeatCount => 1
+            //     });
+            // }
+            // else{
+                Attention.playTone(Attention.TONE_LOUD_BEEP);
+            // }
+        }
+
+        if (Attention has :vibrate && Attention has :VibeProfile) {
+            Attention.vibrate([
+                new Attention.VibeProfile(1000, 1000)
+            ]);
         }
     }
 

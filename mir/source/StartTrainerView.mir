@@ -1,595 +1,539 @@
-[ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [Attention,1,13,22]; ]
-using Toybox.Attention;
-[ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [Graphics,2,13,21]; ]
-using Toybox.Graphics;
-[ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 3; @symbol_usingdef<0> = [Toybox,3,6,12]; @symbol_usingdef<1> = [Math,3,13,17]; ]
-using Toybox.Math;
-[ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 4; @symbol_usingdef<0> = [Toybox,4,6,12]; @symbol_usingdef<1> = [System,4,13,19]; ]
-using Toybox.System;
-[ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 5; @symbol_usingdef<0> = [Toybox,5,6,12]; @symbol_usingdef<1> = [WatchUi,5,13,20]; ]
-using Toybox.WatchUi;
-[ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 7; @symbol_classdef = [StartTrainerView,7,6,22]; @symbol_extends<0> = [WatchUi,7,31,38]; @symbol_extends<1> = [DataField,7,39,48]; ]
+[ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Activity,1,14,22]; ]
+import Toybox.Activity;
+[ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Attention,2,14,23]; ]
+import Toybox.Attention;
+[ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Graphics,3,14,22]; ]
+import Toybox.Graphics;
+[ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [Lang,4,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 5; @symbol_importdef<0> = [Toybox,5,7,13]; @symbol_importdef<1> = [Math,5,14,18]; ]
+import Toybox.Math;
+[ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 6; @symbol_importdef<0> = [Toybox,6,7,13]; @symbol_importdef<1> = [System,6,14,20]; ]
+import Toybox.System;
+[ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 7; @symbol_importdef<0> = [Toybox,7,7,13]; @symbol_importdef<1> = [WatchUi,7,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 9; @symbol_classdef = [StartTrainerView,9,6,22]; @symbol_extends<0> = [WatchUi,9,31,38]; @symbol_extends<1> = [DataField,9,39,48]; ]
 class StartTrainerView extends WatchUi.DataField {
-    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 7; ]
+    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 9; ]
     <init> {
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 21 8 ]
+        symbol [ Graphics %tmp.1 21 37 45 ];
+        %tmp.1 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.2 21 46 55 ];
+        %tmp.2 = getv %tmp.1 :COLOR_RED;
+        putv self :mBackgroundColor %tmp.2;
     }
-    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 7; ]
+    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 9; ]
     static
     <init> {
     }
-    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 8; @position = 10; @symbol_constdef = [SESSION_SECONDS,8,10,25]; ]
-    const SESSION_SECONDS = 30;
-    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 10; @position = 8; @symbol_vardef = [mStartElapsedTime,10,8,25]; ]
-    var mStartElapsedTime;
-    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 11; @position = 8; @symbol_vardef = [mLastElapsedTime,11,8,24]; ]
-    var mLastElapsedTime;
-    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 12; @position = 8; @symbol_vardef = [mStartPending,12,8,21]; ]
-    var mStartPending = false;
-    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 13; @position = 8; @symbol_vardef = [mElapsedSeconds,13,8,23]; ]
-    var mElapsedSeconds = 0;
-    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 14; @position = 8; @symbol_vardef = [mSignalSecond,14,8,21]; ]
-    var mSignalSecond = 0;
-    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 15; @position = 8; @symbol_vardef = [mState,15,8,14]; ]
-    var mState = "ready";
-    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 17; @symbol_functiondef = [initialize,17,13,23]; ]
+    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 10; @position = 10; @symbol_constdef = [SIGNAL_WINDOW_SECONDS,10,10,31]; ]
+    const SIGNAL_WINDOW_SECONDS = 10;
+    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 11; @position = 10; @symbol_constdef = [MIN_SIGNAL_SECONDS,11,10,28]; ]
+    const MIN_SIGNAL_SECONDS = 5;
+    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 12; @position = 10; @symbol_constdef = [GO_SECONDS,12,10,20]; ]
+    const GO_SECONDS = 5;
+    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 14; @position = 8; @symbol_vardef = [mRoundStartTime,14,8,23]; @symbol_type<0> = [Number,14,27,33]; ]
+    var mRoundStartTime as Number or Null = null;
+    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 15; @position = 8; @symbol_vardef = [mSignalTime,15,8,19]; @symbol_type<0> = [Number,15,23,29]; ]
+    var mSignalTime as Number or Null = null;
+    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 16; @position = 8; @symbol_vardef = [mSignalSecond,16,8,21]; @symbol_type<0> = [Number,16,25,31]; ]
+    var mSignalSecond as Number = 0;
+    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 17; @position = 8; @symbol_vardef = [mSignalPlayed,17,8,21]; @symbol_type<0> = [Boolean,17,25,32]; ]
+    var mSignalPlayed as Boolean = false;
+    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 18; @position = 8; @symbol_vardef = [mState,18,8,14]; @symbol_type<0> = [String,18,18,24]; ]
+    var mState as String = "ready";
+    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 19; @position = 8; @symbol_vardef = [mHeadline,19,8,17]; @symbol_type<0> = [String,19,21,27]; ]
+    var mHeadline as String = "READY";
+    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 20; @position = 8; @symbol_vardef = [mButtonLabel,20,8,20]; @symbol_type<0> = [String,20,24,30]; ]
+    var mButtonLabel as String = "START";
+    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 21; @position = 8; @symbol_vardef = [mBackgroundColor,21,8,24]; @symbol_type<0> = [Number,21,28,34]; ]
+    var mBackgroundColor as Number;
+    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 23; @symbol_functiondef = [initialize,23,13,23]; ]
     function initialize() as Void {
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_17_26_20_4_start:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 18 8 ]
-        symbol [ DataField %tmp.2 18 8 17 ];
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_23_26_26_4_start:
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 24 8 ]
+        symbol [ DataField %tmp.2 24 8 17 ];
         %tmp.2 = getv ? :DataField;
-        symbol [ initialize %tmp.3 18 18 28 ];
+        symbol [ initialize %tmp.3 24 18 28 ];
         %tmp.3 = getv function %tmp.2 :initialize;
         invoke %tmp.2 %tmp.3();
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 19 8 ]
-        symbol [ Math %tmp.4 19 8 12 ];
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 25 8 ]
+        symbol [ Math %tmp.4 25 8 12 ];
         %tmp.4 = getm $.Toybox.Math;
-        symbol [ srand %tmp.5 19 13 18 ];
+        symbol [ srand %tmp.5 25 13 18 ];
         %tmp.5 = getv function %tmp.4 :srand;
-        symbol [ System %tmp.6 19 19 25 ];
+        symbol [ System %tmp.6 25 19 25 ];
         %tmp.6 = getm $.Toybox.System;
-        symbol [ getTimer %tmp.7 19 26 34 ];
+        symbol [ getTimer %tmp.7 25 26 34 ];
         %tmp.7 = getv function %tmp.6 :getTimer;
         %tmp.8 = invoke %tmp.6 %tmp.7();
         invoke %tmp.4 %tmp.5(%tmp.8);
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_17_26_20_4_stop:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_23_26_26_4_stop:
     }
-    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 22; @symbol_functiondef = [startSession,22,13,25]; ]
-    function startSession() {
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_22_28_24_4_start:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 23 8 ]
-        %tmp.1 = true;
-        symbol [ mStartPending ? 23 8 21 ];
-        putv self :mStartPending %tmp.1;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_22_28_24_4_stop:
+    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 28; @symbol_functiondef = [startSession,28,13,25]; ]
+    function startSession() as Void {
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_28_36_36_4_start:
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 29 8 ]
+        symbol [ System %tmp.1 29 26 32 ];
+        %tmp.1 = getm $.Toybox.System;
+        symbol [ getTimer %tmp.2 29 33 41 ];
+        %tmp.2 = getv function %tmp.1 :getTimer;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        symbol [ mRoundStartTime ? 29 8 23 ];
+        putv self :mRoundStartTime %tmp.3;
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 30 8 ]
+        symbol [ Math %tmp.4 30 25 29 ];
+        %tmp.4 = getm $.Toybox.Math;
+        symbol [ rand %tmp.5 30 30 34 ];
+        %tmp.5 = getv function %tmp.4 :rand;
+        %tmp.6 = invoke %tmp.4 %tmp.5();
+        symbol [ SIGNAL_WINDOW_SECONDS %tmp.8 31 13 34 ];
+        %tmp.8 = getv ? :SIGNAL_WINDOW_SECONDS;
+        symbol [ MIN_SIGNAL_SECONDS %tmp.10 31 37 55 ];
+        %tmp.10 = getv ? :MIN_SIGNAL_SECONDS;
+        %tmp.11 = sub %tmp.8 %tmp.10;
+        %tmp.12 = mod %tmp.6 %tmp.11;
+        symbol [ MIN_SIGNAL_SECONDS %tmp.14 32 12 30 ];
+        %tmp.14 = getv ? :MIN_SIGNAL_SECONDS;
+        %tmp.15 = add %tmp.12 %tmp.14;
+        symbol [ mSignalSecond ? 30 8 21 ];
+        putv self :mSignalSecond %tmp.15;
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 33 8 ]
+        %tmp.16 = null;
+        symbol [ mSignalTime ? 33 8 19 ];
+        putv self :mSignalTime %tmp.16;
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 34 8 ]
+        %tmp.17 = false;
+        symbol [ mSignalPlayed ? 34 8 21 ];
+        putv self :mSignalPlayed %tmp.17;
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 35 8 ]
+        %tmp.18 = "waiting";
+        symbol [ mState ? 35 8 14 ];
+        putv self :mState %tmp.18;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_28_36_36_4_stop:
     }
-    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 26; @symbol_functiondef = [compute,26,13,20]; @symbol_param<0> = [info,26,21,25]; ]
-    function compute(info) {
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_26_27_68_4_start:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 27 8 ]
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_27_8_29_8_if_stmt:
-        %tmp.1 = lgetv %info;
-        symbol [ info %tmp.1 27 12 16 ];
-        symbol [ elapsedTime %tmp.2 27 17 28 ];
-        %tmp.2 = getv %tmp.1 :elapsedTime;
+    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 38; @symbol_functiondef = [compute,38,13,20]; @symbol_param<0> = [info,38,21,25]; @symbol_param<0>_type<0> = [Activity,38,29,37]; @symbol_param<0>_type<1> = [Info,38,38,42]; ]
+    function compute(info as Activity.Info) as Void {
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_38_52_41_4_start:
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 39 8 ]
+        %tmp.1 = self;
+        symbol [ updateRoundState %tmp.2 39 8 24 ];
+        %tmp.2 = getv function %tmp.1 :updateRoundState;
+        invoke %tmp.1 %tmp.2();
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 40 8 ]
+        %tmp.3 = self;
+        symbol [ updateDisplayState %tmp.4 40 8 26 ];
+        %tmp.4 = getv function %tmp.3 :updateDisplayState;
+        invoke %tmp.3 %tmp.4();
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_38_52_41_4_stop:
+    }
+    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 43; @symbol_functiondef = [updateRoundState,43,13,29]; ]
+    function updateRoundState() as Void {
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_43_40_66_4_start:
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 44 8 ]
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_44_8_47_8_if_stmt:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_44_12_45_36_begin:
+        symbol [ mRoundStartTime %tmp.2 44 12 27 ];
+        %tmp.2 = getv ? :mRoundStartTime;
         %tmp.3 = null;
         %tmp.4 = eq %tmp.2 %tmp.3;
-        bf %tmp.4 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_27_8_29_8_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_27_8_29_8_if_true:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_27_38_29_8_start:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 28 12 ]
+        bt %tmp.4 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_44_8_47_8_if_true;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_45_12_45_36_false:
+        symbol [ mState %tmp.6 45 12 18 ];
+        %tmp.6 = getv ? :mState;
+        symbol [ equals %tmp.7 45 19 25 ];
+        %tmp.7 = getv function %tmp.6 :equals;
+        %tmp.8 = "finished";
+        %tmp.9 = invoke %tmp.6 %tmp.7(%tmp.8);
+        push %tmp.9;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_45_12_45_36_end:
+        %tmp.10 = phi [%tmp.4 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_44_12_45_36_begin] [%tmp.9 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_45_12_45_36_false] [%tmp.10 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_45_12_45_36_end];
+        bf %tmp.10 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_44_8_47_8_if_end;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_44_8_47_8_if_true:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_45_39_47_8_start:
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 46 12 ]
         ret ?;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_27_38_29_8_stop:
-        goto @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_27_8_29_8_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_27_8_29_8_if_end:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 31 8 ]
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_31_8_36_8_if_stmt:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_31_12_31_59_begin:
-        symbol [ mLastElapsedTime %tmp.6 31 12 28 ];
-        %tmp.6 = getv ? :mLastElapsedTime;
-        %tmp.7 = null;
-        %tmp.8 = ne %tmp.6 %tmp.7;
-        bf %tmp.8 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_31_8_36_8_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_31_40_31_59_true:
-        %tmp.9 = lgetv %info;
-        symbol [ info %tmp.9 31 40 44 ];
-        symbol [ elapsedTime %tmp.10 31 45 56 ];
-        %tmp.10 = getv %tmp.9 :elapsedTime;
-        symbol [ mLastElapsedTime %tmp.12 31 59 75 ];
-        %tmp.12 = getv ? :mLastElapsedTime;
-        %tmp.13 = as %tmp.12 { (!Null) };
-        %tmp.14 = lt %tmp.10 %tmp.13;
-        push %tmp.14;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_31_40_31_59_end:
-        %tmp.15 = phi [%tmp.8 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_31_12_31_59_begin] [%tmp.14 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_31_40_31_59_true] [%tmp.15 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_31_40_31_59_end];
-        bf %tmp.15 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_31_8_36_8_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_31_8_36_8_if_true:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_31_77_36_8_start:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 32 12 ]
-        %tmp.16 = lgetv %info;
-        symbol [ info %tmp.16 32 32 36 ];
-        symbol [ elapsedTime %tmp.17 32 37 48 ];
-        %tmp.17 = getv %tmp.16 :elapsedTime;
-        symbol [ mStartElapsedTime ? 32 12 29 ];
-        putv self :mStartElapsedTime %tmp.17;
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 33 12 ]
-        %tmp.18 = false;
-        symbol [ mStartPending ? 33 12 25 ];
-        putv self :mStartPending %tmp.18;
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 34 12 ]
-        %tmp.19 = 0;
-        symbol [ mElapsedSeconds ? 34 12 27 ];
-        putv self :mElapsedSeconds %tmp.19;
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 35 12 ]
-        %tmp.20 = "ready";
-        symbol [ mState ? 35 12 18 ];
-        putv self :mState %tmp.20;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_31_77_36_8_stop:
-        goto @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_31_8_36_8_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_31_8_36_8_if_end:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 38 8 ]
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_38_8_44_8_if_stmt:
-        symbol [ mStartPending %tmp.22 38 12 25 ];
-        %tmp.22 = getv ? :mStartPending;
-        bf %tmp.22 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_38_8_44_8_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_38_8_44_8_if_true:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_38_27_44_8_start:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 39 12 ]
-        %tmp.23 = lgetv %info;
-        symbol [ info %tmp.23 39 32 36 ];
-        symbol [ elapsedTime %tmp.24 39 37 48 ];
-        %tmp.24 = getv %tmp.23 :elapsedTime;
-        symbol [ mStartElapsedTime ? 39 12 29 ];
-        putv self :mStartElapsedTime %tmp.24;
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 40 12 ]
-        symbol [ Math %tmp.25 40 29 33 ];
-        %tmp.25 = getm $.Toybox.Math;
-        symbol [ rand %tmp.26 40 34 38 ];
-        %tmp.26 = getv function %tmp.25 :rand;
-        %tmp.27 = invoke %tmp.25 %tmp.26();
-        symbol [ SESSION_SECONDS %tmp.29 40 44 59 ];
-        %tmp.29 = getv ? :SESSION_SECONDS;
-        %tmp.30 = 1;
-        %tmp.31 = sub %tmp.29 %tmp.30;
-        %tmp.32 = mod %tmp.27 %tmp.31;
-        %tmp.33 = 1;
-        %tmp.34 = add %tmp.32 %tmp.33;
-        symbol [ mSignalSecond ? 40 12 25 ];
-        putv self :mSignalSecond %tmp.34;
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 41 12 ]
-        %tmp.35 = 0;
-        symbol [ mElapsedSeconds ? 41 12 27 ];
-        putv self :mElapsedSeconds %tmp.35;
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 42 12 ]
-        %tmp.36 = "waiting";
-        symbol [ mState ? 42 12 18 ];
-        putv self :mState %tmp.36;
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 43 12 ]
-        %tmp.37 = false;
-        symbol [ mStartPending ? 43 12 25 ];
-        putv self :mStartPending %tmp.37;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_38_27_44_8_stop:
-        goto @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_38_8_44_8_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_38_8_44_8_if_end:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 46 8 ]
-        %tmp.38 = lgetv %info;
-        symbol [ info %tmp.38 46 27 31 ];
-        symbol [ elapsedTime %tmp.39 46 32 43 ];
-        %tmp.39 = getv %tmp.38 :elapsedTime;
-        symbol [ mLastElapsedTime ? 46 8 24 ];
-        putv self :mLastElapsedTime %tmp.39;
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 48 8 ]
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_48_8_67_8_if_stmt:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_48_12_48_51_begin:
-        symbol [ mStartElapsedTime %tmp.41 48 12 29 ];
-        %tmp.41 = getv ? :mStartElapsedTime;
-        %tmp.42 = null;
-        %tmp.43 = ne %tmp.41 %tmp.42;
-        bf %tmp.43 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_48_8_67_8_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_48_41_48_51_true:
-        symbol [ mState %tmp.45 48 41 47 ];
-        %tmp.45 = getv ? :mState;
-        %tmp.46 = "ready";
-        %tmp.47 = ne %tmp.45 %tmp.46;
-        push %tmp.47;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_48_41_48_51_end:
-        %tmp.48 = phi [%tmp.43 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_48_12_48_51_begin] [%tmp.47 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_48_41_48_51_true] [%tmp.48 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_48_41_48_51_end];
-        bf %tmp.48 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_48_8_67_8_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_48_8_67_8_if_true:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_48_60_67_8_start:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 49 12 ]
-        %tmp.49 = lgetv %info;
-        symbol [ info %tmp.49 49 31 35 ];
-        symbol [ elapsedTime %tmp.50 49 36 47 ];
-        %tmp.50 = getv %tmp.49 :elapsedTime;
-        symbol [ mStartElapsedTime %tmp.52 49 50 67 ];
-        %tmp.52 = getv ? :mStartElapsedTime;
-        %tmp.53 = as %tmp.52 { (!Null) };
-        %tmp.54 = sub %tmp.50 %tmp.53;
-        %tmp.55 = 1000;
-        %tmp.56 = div %tmp.54 %tmp.55;
-        symbol [ mElapsedSeconds ? 49 12 27 ];
-        putv self :mElapsedSeconds %tmp.56;
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 51 12 ]
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_51_12_62_12_if_stmt:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_51_16_53_34_begin:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_51_16_52_35_begin:
-        symbol [ mState %tmp.58 51 16 22 ];
-        %tmp.58 = getv ? :mState;
-        %tmp.59 = "waiting";
-        %tmp.60 = eq %tmp.58 %tmp.59;
-        bf %tmp.60 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_51_12_62_12_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_52_16_52_35_true:
-        symbol [ mElapsedSeconds %tmp.62 52 16 31 ];
-        %tmp.62 = getv ? :mElapsedSeconds;
-        symbol [ mSignalSecond %tmp.64 52 35 48 ];
-        %tmp.64 = getv ? :mSignalSecond;
-        %tmp.65 = gte %tmp.62 %tmp.64;
-        push %tmp.65;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_52_16_52_35_end:
-        %tmp.66 = phi [%tmp.60 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_51_16_52_35_begin] [%tmp.65 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_52_16_52_35_true] [%tmp.66 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_52_16_52_35_end];
-        bf %tmp.66 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_51_12_62_12_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_53_16_53_34_true:
-        symbol [ mElapsedSeconds %tmp.68 53 16 31 ];
-        %tmp.68 = getv ? :mElapsedSeconds;
-        symbol [ SESSION_SECONDS %tmp.70 53 34 49 ];
-        %tmp.70 = getv ? :SESSION_SECONDS;
-        %tmp.71 = lt %tmp.68 %tmp.70;
-        push %tmp.71;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_53_16_53_34_end:
-        %tmp.72 = phi [%tmp.66 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_51_16_53_34_begin] [%tmp.71 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_53_16_53_34_true] [%tmp.72 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_53_16_53_34_end];
-        bf %tmp.72 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_51_12_62_12_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_51_12_62_12_if_true:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_53_51_62_12_start:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 54 16 ]
-        %tmp.73 = "go";
-        symbol [ mState ? 54 16 22 ];
-        putv self :mState %tmp.73;
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 55 16 ]
-        symbol [ Attention %tmp.74 55 16 25 ];
-        %tmp.74 = getm $.Toybox.Attention;
-        symbol [ playTone %tmp.75 55 26 34 ];
-        %tmp.75 = getv function %tmp.74 :playTone;
-        %tmp.76 = newd 2;
-        %tmp.78 = const :toneProfile;
-        symbol [ toneProfile %tmp.78 56 21 32 const ];
-        %tmp.79 = newa 2;
-        symbol [ Attention %tmp.82 57 28 37 ];
-        %tmp.82 = getm $.Toybox.Attention;
-        symbol [ ToneProfile %tmp.83 57 38 49 ];
-        %tmp.83 = getv function ? %tmp.82 :ToneProfile;
-        %tmp.84 = 2200;
-        %tmp.85 = 180;
-        %tmp.80 = newc %tmp.83 (%tmp.84, %tmp.85);
-        %tmp.86 = dup %tmp.79;
-        %tmp.87 = aputv %tmp.86 0 %tmp.80;
-        symbol [ Attention %tmp.90 58 28 37 ];
-        %tmp.90 = getm $.Toybox.Attention;
-        symbol [ ToneProfile %tmp.91 58 38 49 ];
-        %tmp.91 = getv function ? %tmp.90 :ToneProfile;
-        %tmp.92 = 2800;
-        %tmp.93 = 250;
-        %tmp.88 = newc %tmp.91 (%tmp.92, %tmp.93);
-        %tmp.94 = dup %tmp.87;
-        %tmp.95 = aputv %tmp.94 1 %tmp.88;
-        %tmp.96 = dup %tmp.76;
-        %tmp.97 = aputv %tmp.96 %tmp.78 %tmp.95;
-        %tmp.99 = const :repeatCount;
-        symbol [ repeatCount %tmp.99 60 21 32 const ];
-        %tmp.100 = 2;
-        %tmp.101 = dup %tmp.97;
-        %tmp.102 = aputv %tmp.101 %tmp.99 %tmp.100;
-        invoke %tmp.74 %tmp.75(%tmp.102);
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_53_51_62_12_stop:
-        goto @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_51_12_62_12_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_51_12_62_12_if_end:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_45_39_47_8_stop:
+        goto @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_44_8_47_8_if_end;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_44_8_47_8_if_end:
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 49 8 ]
+        [ "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_43_40_66_4_start" "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_43_40_66_4_stop" ]
+        %roundStartTime.1 = local;
+        symbol [ roundStartTime %roundStartTime.1 49 12 26 ];
+        symbol [ mRoundStartTime %tmp.12 49 29 44 ];
+        %tmp.12 = getv ? :mRoundStartTime;
+        %tmp.13 = as %tmp.12 Number;
+        symbol [ Number %tmp.13 49 48 54 ];
+        lputv %roundStartTime.1 %tmp.13;
+        symbol [ roundStartTime %roundStartTime.1 49 12 26 ];
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 50 8 ]
+        [ "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_43_40_66_4_start" "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_43_40_66_4_stop" ]
+        %currentTime.2 = local;
+        symbol [ currentTime %currentTime.2 50 12 23 ];
+        symbol [ System %tmp.14 50 26 32 ];
+        %tmp.14 = getm $.Toybox.System;
+        symbol [ getTimer %tmp.15 50 33 41 ];
+        %tmp.15 = getv function %tmp.14 :getTimer;
+        %tmp.16 = invoke %tmp.14 %tmp.15();
+        lputv %currentTime.2 %tmp.16;
+        symbol [ currentTime %currentTime.2 50 12 23 ];
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 51 8 ]
+        [ "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_43_40_66_4_start" "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_43_40_66_4_stop" ]
+        %elapsedSeconds.3 = local;
+        symbol [ elapsedSeconds %elapsedSeconds.3 51 12 26 ];
+        %tmp.17 = lgetv %currentTime.2;
+        symbol [ currentTime %tmp.17 51 30 41 ];
+        %tmp.18 = lgetv %roundStartTime.1;
+        symbol [ roundStartTime %tmp.18 51 44 58 ];
+        %tmp.19 = sub %tmp.17 %tmp.18;
+        %tmp.20 = 1000;
+        %tmp.21 = div %tmp.19 %tmp.20;
+        lputv %elapsedSeconds.3 %tmp.21;
+        symbol [ elapsedSeconds %elapsedSeconds.3 51 12 26 ];
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 53 8 ]
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_53_8_65_8_if_stmt:
+        %tmp.22 = lgetv %elapsedSeconds.3;
+        symbol [ elapsedSeconds %tmp.22 53 12 26 ];
+        symbol [ mSignalSecond %tmp.24 53 29 42 ];
+        %tmp.24 = getv ? :mSignalSecond;
+        %tmp.25 = lt %tmp.22 %tmp.24;
+        bf %tmp.25 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_53_8_65_8_if_false;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_53_8_65_8_if_true:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_53_44_55_8_start:
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 54 12 ]
+        %tmp.26 = "waiting";
+        symbol [ mState ? 54 12 18 ];
+        putv self :mState %tmp.26;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_53_44_55_8_stop:
+        goto @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_53_8_65_8_if_end;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_53_8_65_8_if_false:
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 55 15 ]
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_55_15_65_8_if_stmt:
+        symbol [ mSignalPlayed %tmp.28 55 20 33 ];
+        %tmp.28 = getv ? :mSignalPlayed;
+        %tmp.29 = not %tmp.28;
+        bf %tmp.29 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_55_15_65_8_if_false;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_55_15_65_8_if_true:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_55_35_60_8_start:
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 56 12 ]
+        %tmp.30 = "go";
+        symbol [ mState ? 56 12 18 ];
+        putv self :mState %tmp.30;
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 57 12 ]
+        %tmp.31 = true;
+        symbol [ mSignalPlayed ? 57 12 25 ];
+        putv self :mSignalPlayed %tmp.31;
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 58 12 ]
+        %tmp.32 = lgetv %currentTime.2;
+        symbol [ currentTime %tmp.32 58 26 37 ];
+        symbol [ mSignalTime ? 58 12 23 ];
+        putv self :mSignalTime %tmp.32;
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 59 12 ]
+        %tmp.33 = self;
+        symbol [ playStartCue %tmp.34 59 12 24 ];
+        %tmp.34 = getv function %tmp.33 :playStartCue;
+        invoke %tmp.33 %tmp.34();
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_55_35_60_8_stop:
+        goto @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_55_15_65_8_if_end;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_55_15_65_8_if_false:
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 60 15 ]
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_60_15_65_8_if_stmt:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_60_19_61_71_begin:
+        symbol [ mSignalTime %tmp.36 60 19 30 ];
+        %tmp.36 = getv ? :mSignalTime;
+        %tmp.37 = null;
+        %tmp.38 = ne %tmp.36 %tmp.37;
+        bf %tmp.38 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_60_15_65_8_if_else_false;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_61_12_61_71_true:
+        %tmp.39 = lgetv %currentTime.2;
+        symbol [ currentTime %tmp.39 61 12 23 ];
+        symbol [ mSignalTime %tmp.41 61 27 38 ];
+        %tmp.41 = getv ? :mSignalTime;
+        %tmp.42 = as %tmp.41 { (!Null) };
+        %tmp.43 = as %tmp.42 Number;
+        symbol [ Number %tmp.43 61 42 48 ];
+        %tmp.44 = sub %tmp.39 %tmp.43;
+        symbol [ GO_SECONDS %tmp.46 61 54 64 ];
+        %tmp.46 = getv ? :GO_SECONDS;
+        %tmp.47 = 1000;
+        %tmp.48 = mul %tmp.46 %tmp.47;
+        %tmp.49 = gte %tmp.44 %tmp.48;
+        push %tmp.49;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_61_12_61_71_end:
+        %tmp.50 = phi [%tmp.38 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_60_19_61_71_begin] [%tmp.49 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_61_12_61_71_true] [%tmp.50 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_61_12_61_71_end];
+        bf %tmp.50 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_60_15_65_8_if_else_false;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_60_15_65_8_if_true:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_61_74_63_8_start:
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 62 12 ]
+        %tmp.51 = "finished";
+        symbol [ mState ? 62 12 18 ];
+        putv self :mState %tmp.51;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_61_74_63_8_stop:
+        goto @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_60_15_65_8_if_end;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_60_15_65_8_if_else_false:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_63_15_65_8_start:
 [ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 64 12 ]
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_64_12_66_12_if_stmt:
-        symbol [ mElapsedSeconds %tmp.104 64 16 31 ];
-        %tmp.104 = getv ? :mElapsedSeconds;
-        symbol [ SESSION_SECONDS %tmp.106 64 35 50 ];
-        %tmp.106 = getv ? :SESSION_SECONDS;
-        %tmp.107 = gte %tmp.104 %tmp.106;
-        bf %tmp.107 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_64_12_66_12_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_64_12_66_12_if_true:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_64_52_66_12_start:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 65 16 ]
-        %tmp.108 = "finished";
-        symbol [ mState ? 65 16 22 ];
-        putv self :mState %tmp.108;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_64_52_66_12_stop:
-        goto @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_64_12_66_12_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_64_12_66_12_if_end:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_48_60_67_8_stop:
-        goto @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_48_8_67_8_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_48_8_67_8_if_end:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_26_27_68_4_stop:
+        %tmp.52 = "go";
+        symbol [ mState ? 64 12 18 ];
+        putv self :mState %tmp.52;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_63_15_65_8_stop:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_60_15_65_8_if_end:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_55_15_65_8_if_end:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_53_8_65_8_if_end:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_43_40_66_4_stop:
     }
-    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 70; @symbol_functiondef = [onUpdate,70,13,21]; @symbol_param<0> = [dc,70,22,24]; ]
-    function onUpdate(dc) {
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_70_26_116_4_start:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 71 8 ]
-        [ "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_70_26_116_4_start" "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_70_26_116_4_stop" ]
-        %backgroundColor.1 = local;
-        symbol [ backgroundColor %backgroundColor.1 71 12 27 ];
-        symbol [ Graphics %tmp.1 71 30 38 ];
-        %tmp.1 = getm $.Toybox.Graphics;
-        symbol [ COLOR_BLACK %tmp.2 71 39 50 ];
-        %tmp.2 = getv %tmp.1 :COLOR_BLACK;
-        lputv %backgroundColor.1 %tmp.2;
-        symbol [ backgroundColor %backgroundColor.1 71 12 27 ];
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 72 8 ]
-        [ "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_70_26_116_4_start" "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_70_26_116_4_stop" ]
-        %foregroundColor.2 = local;
-        symbol [ foregroundColor %foregroundColor.2 72 12 27 ];
-        symbol [ Graphics %tmp.3 72 30 38 ];
-        %tmp.3 = getm $.Toybox.Graphics;
-        symbol [ COLOR_WHITE %tmp.4 72 39 50 ];
-        %tmp.4 = getv %tmp.3 :COLOR_WHITE;
-        lputv %foregroundColor.2 %tmp.4;
-        symbol [ foregroundColor %foregroundColor.2 72 12 27 ];
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 73 8 ]
-        [ "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_70_26_116_4_start" "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_70_26_116_4_stop" ]
-        %headline.3 = local;
-        symbol [ headline %headline.3 73 12 20 ];
-        %tmp.5 = "READY";
-        lputv %headline.3 %tmp.5;
-        symbol [ headline %headline.3 73 12 20 ];
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 74 8 ]
-        [ "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_70_26_116_4_start" "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_70_26_116_4_stop" ]
-        %secondsRemaining.4 = local;
-        symbol [ secondsRemaining %secondsRemaining.4 74 12 28 ];
-        symbol [ SESSION_SECONDS %tmp.7 74 31 46 ];
-        %tmp.7 = getv ? :SESSION_SECONDS;
-        lputv %secondsRemaining.4 %tmp.7;
-        symbol [ secondsRemaining %secondsRemaining.4 74 12 28 ];
+    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 68; @symbol_functiondef = [playStartCue,68,13,25]; ]
+    function playStartCue() as Void {
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_68_36_73_4_start:
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 69 8 ]
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_69_8_72_8_if_stmt:
+        symbol [ Attention %tmp.1 69 12 21 ];
+        %tmp.1 = getm $.Toybox.Attention;
+        %tmp.3 = const :playTone;
+        symbol [ playTone %tmp.3 69 27 35 const ];
+        %tmp.4 = canhazplz %tmp.1 %tmp.3;
+        bf %tmp.4 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_69_8_72_8_if_end;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_69_8_72_8_if_true:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_69_37_72_8_start:
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 70 12 ]
+        symbol [ Attention %tmp.5 70 12 21 ];
+        %tmp.5 = getm $.Toybox.Attention;
+        symbol [ playTone %tmp.6 70 22 30 ];
+        %tmp.6 = getv function %tmp.5 :playTone;
+        symbol [ Attention %tmp.7 70 31 40 ];
+        %tmp.7 = getm $.Toybox.Attention;
+        symbol [ TONE_LOW_BATTERY %tmp.8 70 41 57 ];
+        %tmp.8 = getv %tmp.7 :TONE_LOW_BATTERY;
+        invoke %tmp.5 %tmp.6(%tmp.8);
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_69_37_72_8_stop:
+        goto @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_69_8_72_8_if_end;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_69_8_72_8_if_end:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_68_36_73_4_stop:
+    }
+    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 75; @symbol_functiondef = [updateDisplayState,75,13,31]; ]
+    function updateDisplayState() as Void {
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_75_42_93_4_start:
 [ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 76 8 ]
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_76_8_89_8_if_stmt:
-        symbol [ mState %tmp.9 76 12 18 ];
-        %tmp.9 = getv ? :mState;
-        %tmp.10 = "waiting";
-        %tmp.11 = eq %tmp.9 %tmp.10;
-        bf %tmp.11 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_76_8_89_8_if_false;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_76_8_89_8_if_true:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_76_33_80_8_start:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 77 12 ]
-        symbol [ Graphics %tmp.12 77 30 38 ];
-        %tmp.12 = getm $.Toybox.Graphics;
-        symbol [ COLOR_RED %tmp.13 77 39 48 ];
-        %tmp.13 = getv %tmp.12 :COLOR_RED;
-        lputv %backgroundColor.1 %tmp.13;
-        symbol [ backgroundColor %backgroundColor.1 77 12 27 ];
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 78 12 ]
-        %tmp.14 = "WAIT";
-        lputv %headline.3 %tmp.14;
-        symbol [ headline %headline.3 78 12 20 ];
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 79 12 ]
-        symbol [ SESSION_SECONDS %tmp.16 79 31 46 ];
-        %tmp.16 = getv ? :SESSION_SECONDS;
-        symbol [ mElapsedSeconds %tmp.18 79 49 64 ];
-        %tmp.18 = getv ? :mElapsedSeconds;
-        %tmp.19 = sub %tmp.16 %tmp.18;
-        lputv %secondsRemaining.4 %tmp.19;
-        symbol [ secondsRemaining %secondsRemaining.4 79 12 28 ];
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_76_33_80_8_stop:
-        goto @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_76_8_89_8_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_76_8_89_8_if_false:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 80 15 ]
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_80_15_89_8_if_stmt:
-        symbol [ mState %tmp.21 80 19 25 ];
-        %tmp.21 = getv ? :mState;
-        %tmp.22 = "go";
-        %tmp.23 = eq %tmp.21 %tmp.22;
-        bf %tmp.23 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_80_15_89_8_if_false;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_80_15_89_8_if_true:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_80_35_84_8_start:
+        %tmp.1 = "READY";
+        symbol [ mHeadline ? 76 8 17 ];
+        putv self :mHeadline %tmp.1;
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 77 8 ]
+        %tmp.2 = "TAP ANYWHERE\nTO START";
+        symbol [ mButtonLabel ? 77 8 20 ];
+        putv self :mButtonLabel %tmp.2;
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 78 8 ]
+        symbol [ Graphics %tmp.3 78 27 35 ];
+        %tmp.3 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.4 78 36 45 ];
+        %tmp.4 = getv %tmp.3 :COLOR_RED;
+        symbol [ mBackgroundColor ? 78 8 24 ];
+        putv self :mBackgroundColor %tmp.4;
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 80 8 ]
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_80_8_92_8_if_stmt:
+        symbol [ mState %tmp.6 80 12 18 ];
+        %tmp.6 = getv ? :mState;
+        symbol [ equals %tmp.7 80 19 25 ];
+        %tmp.7 = getv function %tmp.6 :equals;
+        %tmp.8 = "waiting";
+        %tmp.9 = invoke %tmp.6 %tmp.7(%tmp.8);
+        bf %tmp.9 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_80_8_92_8_if_false;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_80_8_92_8_if_true:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_80_38_84_8_start:
 [ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 81 12 ]
-        symbol [ Graphics %tmp.24 81 30 38 ];
-        %tmp.24 = getm $.Toybox.Graphics;
-        symbol [ COLOR_GREEN %tmp.25 81 39 50 ];
-        %tmp.25 = getv %tmp.24 :COLOR_GREEN;
-        lputv %backgroundColor.1 %tmp.25;
-        symbol [ backgroundColor %backgroundColor.1 81 12 27 ];
+        %tmp.10 = "SET...";
+        symbol [ mHeadline ? 81 12 21 ];
+        putv self :mHeadline %tmp.10;
 [ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 82 12 ]
-        %tmp.26 = "GO!";
-        lputv %headline.3 %tmp.26;
-        symbol [ headline %headline.3 82 12 20 ];
+        %tmp.11 = "TAP TO\nRESTART";
+        symbol [ mButtonLabel ? 82 12 24 ];
+        putv self :mButtonLabel %tmp.11;
 [ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 83 12 ]
-        symbol [ SESSION_SECONDS %tmp.28 83 31 46 ];
-        %tmp.28 = getv ? :SESSION_SECONDS;
-        symbol [ mElapsedSeconds %tmp.30 83 49 64 ];
-        %tmp.30 = getv ? :mElapsedSeconds;
-        %tmp.31 = sub %tmp.28 %tmp.30;
-        lputv %secondsRemaining.4 %tmp.31;
-        symbol [ secondsRemaining %secondsRemaining.4 83 12 28 ];
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_80_35_84_8_stop:
-        goto @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_80_15_89_8_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_80_15_89_8_if_false:
+        symbol [ Graphics %tmp.12 83 31 39 ];
+        %tmp.12 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.13 83 40 49 ];
+        %tmp.13 = getv %tmp.12 :COLOR_RED;
+        symbol [ mBackgroundColor ? 83 12 28 ];
+        putv self :mBackgroundColor %tmp.13;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_80_38_84_8_stop:
+        goto @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_80_8_92_8_if_end;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_80_8_92_8_if_false:
 [ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 84 15 ]
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_84_15_89_8_if_stmt:
-        symbol [ mState %tmp.33 84 19 25 ];
-        %tmp.33 = getv ? :mState;
-        %tmp.34 = "finished";
-        %tmp.35 = eq %tmp.33 %tmp.34;
-        bf %tmp.35 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_84_15_89_8_if_else_false;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_84_15_89_8_if_true:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_84_41_87_8_start:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_84_15_92_8_if_stmt:
+        symbol [ mState %tmp.15 84 19 25 ];
+        %tmp.15 = getv ? :mState;
+        symbol [ equals %tmp.16 84 26 32 ];
+        %tmp.16 = getv function %tmp.15 :equals;
+        %tmp.17 = "go";
+        %tmp.18 = invoke %tmp.15 %tmp.16(%tmp.17);
+        bf %tmp.18 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_84_15_92_8_if_false;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_84_15_92_8_if_true:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_84_40_88_8_start:
 [ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 85 12 ]
-        %tmp.36 = "DONE";
-        lputv %headline.3 %tmp.36;
-        symbol [ headline %headline.3 85 12 20 ];
+        %tmp.19 = "GO!";
+        symbol [ mHeadline ? 85 12 21 ];
+        putv self :mHeadline %tmp.19;
 [ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 86 12 ]
-        %tmp.37 = 0;
-        lputv %secondsRemaining.4 %tmp.37;
-        symbol [ secondsRemaining %secondsRemaining.4 86 12 28 ];
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_84_41_87_8_stop:
-        goto @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_84_15_89_8_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_84_15_89_8_if_else_false:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_87_15_89_8_start:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 88 12 ]
-        %tmp.38 = "PRESS LAP";
-        lputv %headline.3 %tmp.38;
-        symbol [ headline %headline.3 88 12 20 ];
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_87_15_89_8_stop:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_84_15_89_8_if_end:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_80_15_89_8_if_end:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_76_8_89_8_if_end:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 91 8 ]
-        %tmp.39 = lgetv %dc;
-        symbol [ dc %tmp.39 91 8 10 ];
-        symbol [ setColor %tmp.40 91 11 19 ];
-        %tmp.40 = getv function %tmp.39 :setColor;
-        %tmp.41 = lgetv %foregroundColor.2;
-        symbol [ foregroundColor %tmp.41 91 20 35 ];
-        %tmp.42 = lgetv %backgroundColor.1;
-        symbol [ backgroundColor %tmp.42 91 37 52 ];
-        invoke %tmp.39 %tmp.40(%tmp.41, %tmp.42);
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 92 8 ]
-        %tmp.43 = lgetv %dc;
-        symbol [ dc %tmp.43 92 8 10 ];
-        symbol [ clear %tmp.44 92 11 16 ];
-        %tmp.44 = getv function %tmp.43 :clear;
-        invoke %tmp.43 %tmp.44();
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 94 8 ]
-        [ "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_70_26_116_4_start" "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_70_26_116_4_stop" ]
-        %centerX.5 = local;
-        symbol [ centerX %centerX.5 94 12 19 ];
-        %tmp.45 = lgetv %dc;
-        symbol [ dc %tmp.45 94 22 24 ];
-        symbol [ getWidth %tmp.46 94 25 33 ];
-        %tmp.46 = getv function %tmp.45 :getWidth;
-        %tmp.47 = invoke %tmp.45 %tmp.46();
-        %tmp.48 = 2;
-        %tmp.49 = div %tmp.47 %tmp.48;
-        lputv %centerX.5 %tmp.49;
-        symbol [ centerX %centerX.5 94 12 19 ];
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 95 8 ]
-        [ "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_70_26_116_4_start" "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_70_26_116_4_stop" ]
-        %centerY.6 = local;
-        symbol [ centerY %centerY.6 95 12 19 ];
-        %tmp.50 = lgetv %dc;
-        symbol [ dc %tmp.50 95 22 24 ];
-        symbol [ getHeight %tmp.51 95 25 34 ];
-        %tmp.51 = getv function %tmp.50 :getHeight;
-        %tmp.52 = invoke %tmp.50 %tmp.51();
-        %tmp.53 = 2;
-        %tmp.54 = div %tmp.52 %tmp.53;
-        lputv %centerY.6 %tmp.54;
-        symbol [ centerY %centerY.6 95 12 19 ];
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 96 8 ]
-        [ "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_70_26_116_4_start" "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_70_26_116_4_stop" ]
-        %timeFont.7 = local;
-        symbol [ timeFont %timeFont.7 96 12 20 ];
-        symbol [ Graphics %tmp.55 96 23 31 ];
-        %tmp.55 = getm $.Toybox.Graphics;
-        symbol [ FONT_MEDIUM %tmp.56 96 32 43 ];
-        %tmp.56 = getv %tmp.55 :FONT_MEDIUM;
-        lputv %timeFont.7 %tmp.56;
-        symbol [ timeFont %timeFont.7 96 12 20 ];
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 98 8 ]
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_98_8_108_8_if_stmt:
-        %tmp.57 = lgetv %dc;
-        symbol [ dc %tmp.57 98 12 14 ];
-        symbol [ getHeight %tmp.58 98 15 24 ];
-        %tmp.58 = getv function %tmp.57 :getHeight;
-        %tmp.59 = invoke %tmp.57 %tmp.58();
-        %tmp.60 = 50;
-        %tmp.61 = gte %tmp.59 %tmp.60;
-        bf %tmp.61 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_98_8_108_8_if_else_false;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_98_8_108_8_if_true:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_98_34_106_8_start:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 99 12 ]
-        %tmp.62 = lgetv %dc;
-        symbol [ dc %tmp.62 99 12 14 ];
-        symbol [ drawText %tmp.63 99 15 23 ];
-        %tmp.63 = getv function %tmp.62 :drawText;
-        %tmp.64 = lgetv %centerX.5;
-        symbol [ centerX %tmp.64 100 16 23 ];
-        %tmp.65 = lgetv %centerY.6;
-        symbol [ centerY %tmp.65 101 16 23 ];
-        %tmp.66 = 20;
-        %tmp.67 = sub %tmp.65 %tmp.66;
-        symbol [ Graphics %tmp.68 102 16 24 ];
-        %tmp.68 = getm $.Toybox.Graphics;
-        symbol [ FONT_SMALL %tmp.69 102 25 35 ];
-        %tmp.69 = getv %tmp.68 :FONT_SMALL;
-        %tmp.70 = lgetv %headline.3;
-        symbol [ headline %tmp.70 103 16 24 ];
-        symbol [ Graphics %tmp.71 104 16 24 ];
-        %tmp.71 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.72 104 25 44 ];
-        %tmp.72 = getv %tmp.71 :TEXT_JUSTIFY_CENTER;
-        invoke %tmp.62 %tmp.63(%tmp.64, %tmp.67, %tmp.69, %tmp.70, %tmp.72);
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_98_34_106_8_stop:
-        goto @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_98_8_108_8_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_98_8_108_8_if_else_false:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_106_15_108_8_start:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 107 12 ]
-        symbol [ Graphics %tmp.73 107 23 31 ];
-        %tmp.73 = getm $.Toybox.Graphics;
-        symbol [ FONT_SMALL %tmp.74 107 32 42 ];
-        %tmp.74 = getv %tmp.73 :FONT_SMALL;
-        lputv %timeFont.7 %tmp.74;
-        symbol [ timeFont %timeFont.7 107 12 20 ];
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_106_15_108_8_stop:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_98_8_108_8_if_end:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 109 8 ]
-        %tmp.75 = lgetv %dc;
-        symbol [ dc %tmp.75 109 8 10 ];
-        symbol [ drawText %tmp.76 109 11 19 ];
-        %tmp.76 = getv function %tmp.75 :drawText;
-        %tmp.77 = lgetv %centerX.5;
-        symbol [ centerX %tmp.77 110 12 19 ];
-        %tmp.78 = lgetv %centerY.6;
-        symbol [ centerY %tmp.78 111 12 19 ];
-        %tmp.79 = lgetv %timeFont.7;
-        symbol [ timeFont %tmp.79 112 12 20 ];
-        %tmp.80 = self;
-        symbol [ formatTime %tmp.81 113 12 22 ];
-        %tmp.81 = getv function %tmp.80 :formatTime;
-        %tmp.82 = lgetv %secondsRemaining.4;
-        symbol [ secondsRemaining %tmp.82 113 23 39 ];
-        %tmp.83 = invoke %tmp.80 %tmp.81(%tmp.82);
-        symbol [ Graphics %tmp.84 114 12 20 ];
-        %tmp.84 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.85 114 21 40 ];
-        %tmp.85 = getv %tmp.84 :TEXT_JUSTIFY_CENTER;
-        invoke %tmp.75 %tmp.76(%tmp.77, %tmp.78, %tmp.79, %tmp.83, %tmp.85);
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_70_26_116_4_stop:
+        %tmp.20 = "TAP TO\nRESTART";
+        symbol [ mButtonLabel ? 86 12 24 ];
+        putv self :mButtonLabel %tmp.20;
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 87 12 ]
+        symbol [ Graphics %tmp.21 87 31 39 ];
+        %tmp.21 = getm $.Toybox.Graphics;
+        symbol [ COLOR_GREEN %tmp.22 87 40 51 ];
+        %tmp.22 = getv %tmp.21 :COLOR_GREEN;
+        symbol [ mBackgroundColor ? 87 12 28 ];
+        putv self :mBackgroundColor %tmp.22;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_84_40_88_8_stop:
+        goto @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_84_15_92_8_if_end;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_84_15_92_8_if_false:
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 88 15 ]
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_88_15_92_8_if_stmt:
+        symbol [ mState %tmp.24 88 19 25 ];
+        %tmp.24 = getv ? :mState;
+        symbol [ equals %tmp.25 88 26 32 ];
+        %tmp.25 = getv function %tmp.24 :equals;
+        %tmp.26 = "finished";
+        %tmp.27 = invoke %tmp.24 %tmp.25(%tmp.26);
+        bf %tmp.27 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_88_15_92_8_if_end;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_88_15_92_8_if_true:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_88_46_92_8_start:
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 89 12 ]
+        %tmp.28 = "READY";
+        symbol [ mHeadline ? 89 12 21 ];
+        putv self :mHeadline %tmp.28;
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 90 12 ]
+        %tmp.29 = "TAP ANYWHERE\nTO START";
+        symbol [ mButtonLabel ? 90 12 24 ];
+        putv self :mButtonLabel %tmp.29;
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 91 12 ]
+        symbol [ Graphics %tmp.30 91 31 39 ];
+        %tmp.30 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.31 91 40 49 ];
+        %tmp.31 = getv %tmp.30 :COLOR_RED;
+        symbol [ mBackgroundColor ? 91 12 28 ];
+        putv self :mBackgroundColor %tmp.31;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_88_46_92_8_stop:
+        goto @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_88_15_92_8_if_end;
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_88_15_92_8_if_end:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_84_15_92_8_if_end:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_80_8_92_8_if_end:
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_75_42_93_4_stop:
     }
-    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 118; @symbol_functiondef = [formatTime,118,13,23]; @symbol_param<0> = [seconds,118,24,31]; ]
-    function formatTime(seconds) {
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_118_33_123_4_start:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 119 8 ]
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_119_8_121_8_if_stmt:
-        %tmp.1 = lgetv %seconds;
-        symbol [ seconds %tmp.1 119 12 19 ];
-        %tmp.2 = 10;
-        %tmp.3 = lt %tmp.1 %tmp.2;
-        bf %tmp.3 @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_119_8_121_8_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_119_8_121_8_if_true:
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_119_26_121_8_start:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 120 12 ]
-        %tmp.4 = "0:0";
-        %tmp.5 = lgetv %seconds;
-        symbol [ seconds %tmp.5 120 27 34 ];
-        symbol [ toString %tmp.6 120 35 43 ];
-        %tmp.6 = getv function %tmp.5 :toString;
+    [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 95; @symbol_functiondef = [onUpdate,95,13,21]; @symbol_param<0> = [dc,95,22,24]; @symbol_param<0>_type<0> = [Dc,95,28,30]; ]
+    function onUpdate(dc as Dc) as Void {
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_95_40_112_4_start:
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 96 8 ]
+        symbol [ View %tmp.2 96 8 12 ];
+        %tmp.2 = getv ? :View;
+        symbol [ onUpdate %tmp.3 96 13 21 ];
+        %tmp.3 = getv function %tmp.2 :onUpdate;
+        %tmp.4 = lgetv %dc;
+        symbol [ dc %tmp.4 96 22 24 ];
+        invoke %tmp.2 %tmp.3(%tmp.4);
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 97 8 ]
+        [ "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_95_40_112_4_start" "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_95_40_112_4_stop" ]
+        %width.1 = local;
+        symbol [ width %width.1 97 12 17 ];
+        %tmp.5 = lgetv %dc;
+        symbol [ dc %tmp.5 97 20 22 ];
+        symbol [ getWidth %tmp.6 97 23 31 ];
+        %tmp.6 = getv function %tmp.5 :getWidth;
         %tmp.7 = invoke %tmp.5 %tmp.6();
-        %tmp.8 = add %tmp.4 %tmp.7;
-        ret %tmp.8;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_119_26_121_8_stop:
-        goto @_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_119_8_121_8_if_end;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_119_8_121_8_if_end:
-[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 122 8 ]
-        %tmp.9 = "0:";
-        %tmp.10 = lgetv %seconds;
-        symbol [ seconds %tmp.10 122 22 29 ];
-        symbol [ toString %tmp.11 122 30 38 ];
-        %tmp.11 = getv function %tmp.10 :toString;
-        %tmp.12 = invoke %tmp.10 %tmp.11();
-        %tmp.13 = add %tmp.9 %tmp.12;
-        ret %tmp.13;
-_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_118_33_123_4_stop:
+        lputv %width.1 %tmp.7;
+        symbol [ width %width.1 97 12 17 ];
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 98 8 ]
+        [ "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_95_40_112_4_start" "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_95_40_112_4_stop" ]
+        %height.2 = local;
+        symbol [ height %height.2 98 12 18 ];
+        %tmp.8 = lgetv %dc;
+        symbol [ dc %tmp.8 98 21 23 ];
+        symbol [ getHeight %tmp.9 98 24 33 ];
+        %tmp.9 = getv function %tmp.8 :getHeight;
+        %tmp.10 = invoke %tmp.8 %tmp.9();
+        lputv %height.2 %tmp.10;
+        symbol [ height %height.2 98 12 18 ];
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 99 8 ]
+        [ "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_95_40_112_4_start" "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_95_40_112_4_stop" ]
+        %centerX.3 = local;
+        symbol [ centerX %centerX.3 99 12 19 ];
+        %tmp.11 = lgetv %width.1;
+        symbol [ width %tmp.11 99 22 27 ];
+        %tmp.12 = 2;
+        %tmp.13 = div %tmp.11 %tmp.12;
+        lputv %centerX.3 %tmp.13;
+        symbol [ centerX %centerX.3 99 12 19 ];
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 100 8 ]
+        [ "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_95_40_112_4_start" "_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_95_40_112_4_stop" ]
+        %centerY.4 = local;
+        symbol [ centerY %centerY.4 100 12 19 ];
+        %tmp.14 = lgetv %height.2;
+        symbol [ height %tmp.14 100 22 28 ];
+        %tmp.15 = 2;
+        %tmp.16 = div %tmp.14 %tmp.15;
+        lputv %centerY.4 %tmp.16;
+        symbol [ centerY %centerY.4 100 12 19 ];
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 102 8 ]
+        %tmp.17 = lgetv %dc;
+        symbol [ dc %tmp.17 102 8 10 ];
+        symbol [ setColor %tmp.18 102 11 19 ];
+        %tmp.18 = getv function %tmp.17 :setColor;
+        symbol [ Graphics %tmp.19 102 20 28 ];
+        %tmp.19 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.20 102 29 40 ];
+        %tmp.20 = getv %tmp.19 :COLOR_WHITE;
+        symbol [ mBackgroundColor %tmp.22 102 42 58 ];
+        %tmp.22 = getv ? :mBackgroundColor;
+        invoke %tmp.17 %tmp.18(%tmp.20, %tmp.22);
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 103 8 ]
+        %tmp.23 = lgetv %dc;
+        symbol [ dc %tmp.23 103 8 10 ];
+        symbol [ clear %tmp.24 103 11 16 ];
+        %tmp.24 = getv function %tmp.23 :clear;
+        invoke %tmp.23 %tmp.24();
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 104 8 ]
+        %tmp.25 = lgetv %dc;
+        symbol [ dc %tmp.25 104 8 10 ];
+        symbol [ setColor %tmp.26 104 11 19 ];
+        %tmp.26 = getv function %tmp.25 :setColor;
+        symbol [ Graphics %tmp.27 104 20 28 ];
+        %tmp.27 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.28 104 29 40 ];
+        %tmp.28 = getv %tmp.27 :COLOR_WHITE;
+        symbol [ mBackgroundColor %tmp.30 104 42 58 ];
+        %tmp.30 = getv ? :mBackgroundColor;
+        invoke %tmp.25 %tmp.26(%tmp.28, %tmp.30);
+[ "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc" 105 8 ]
+        %tmp.31 = lgetv %dc;
+        symbol [ dc %tmp.31 105 8 10 ];
+        symbol [ drawText %tmp.32 105 11 19 ];
+        %tmp.32 = getv function %tmp.31 :drawText;
+        %tmp.33 = lgetv %centerX.3;
+        symbol [ centerX %tmp.33 106 12 19 ];
+        %tmp.34 = lgetv %centerY.4;
+        symbol [ centerY %tmp.34 107 12 19 ];
+        symbol [ Graphics %tmp.35 108 12 20 ];
+        %tmp.35 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.36 108 21 32 ];
+        %tmp.36 = getv %tmp.35 :FONT_MEDIUM;
+        symbol [ mHeadline %tmp.38 109 12 21 ];
+        %tmp.38 = getv ? :mHeadline;
+        %tmp.39 = "\n \n";
+        %tmp.40 = add %tmp.38 %tmp.39;
+        symbol [ mButtonLabel %tmp.42 109 34 46 ];
+        %tmp.42 = getv ? :mButtonLabel;
+        %tmp.43 = add %tmp.40 %tmp.42;
+        symbol [ Graphics %tmp.44 110 12 20 ];
+        %tmp.44 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.45 110 21 40 ];
+        %tmp.45 = getv %tmp.44 :TEXT_JUSTIFY_CENTER;
+        symbol [ Graphics %tmp.46 110 43 51 ];
+        %tmp.46 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_VCENTER %tmp.47 110 52 72 ];
+        %tmp.47 = getv %tmp.46 :TEXT_JUSTIFY_VCENTER;
+        %tmp.48 = bitor %tmp.45 %tmp.47;
+        invoke %tmp.31 %tmp.32(%tmp.33, %tmp.34, %tmp.36, %tmp.43, %tmp.48);
+_Users_malgorzatamazurek_Projects_start_trainer_source_StartTrainerView_mc_95_40_112_4_stop:
     }
 }
 [ @file = "/Users/malgorzatamazurek/Projects/start-trainer/source/StartTrainerView.mc"; @line = 1; ]
